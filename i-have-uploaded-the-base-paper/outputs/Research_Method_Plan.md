@@ -55,3 +55,10 @@ Primary metrics: mean absolute error (MAE) on ordered grades and quadratic weigh
 
 ## Information still needed to make this executable
 The dataset/modality, grading scale, number of patients and cases per grade, label source and inter-reader agreement, and the exact base-paper loss/selection equations. The uploaded paper’s text could not be extracted in this environment, so the plan deliberately does not invent its formula or reported results. Verify the exact Ord-NLL details directly from the PDF before implementing the reproduction.
+
+## Dataset fit update: SAGE
+The SAGE repository describes 1,300 expert-annotated South Asian GI endoscopy images, 290 patients and 371 visits, with 18 multi-label findings and 14 multi-class categories. It is a broad GI dataset; its public description does not establish an ulcerative-colitis cohort or an ordered UC severity scale such as MES/UCEIS. Therefore, SAGE alone does not support the proposed UC severity study unless the released annotations/data include a verified UC subset with valid severity grades. Do not map general GI classes into severity grades.
+
+SAGE has patient and visit identifiers, so splits should group by patient. Its repository includes an inter-rater disagreement script, but that alone does not establish that the image labels needed for this project have multiple independent reader grades. Inspect annotation files and data dictionary. The data release is described as CC BY-SA 4.0 with an ethical-use clause; follow attribution/share-alike terms, no re-identification, and institutional requirements.
+
+**Decision:** First inspect the actual SAGE label list and image metadata for UC-specific labels and severity grades. If absent, use SAGE only for general GI classification or as an external-domain experiment, and select a UC dataset with patient-level endoscopic images and MES/UCEIS labels (plus multiple reader ratings if available) for the proposed title.

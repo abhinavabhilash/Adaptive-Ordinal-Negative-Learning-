@@ -1,0 +1,1301 @@
+sample_uuid,labels,class
+b055c572-129c-46ca-839c-682b15a44c66,['instrument'],instrument
+a41ed638-3175-419a-9430-92fbbc55d9cc,[],
+cd5a6d41-961f-4c2e-8732-bfde94ff4449,"['pylorus', 'inflammation']",inflammation
+c922bbe2-4a19-420d-a482-faf782513dde,"['esophagus', 'inflammation']",inflammation
+6fa3f546-1cb5-48c1-86a8-ef11db1be102,"['esophagus', 'inflammation']",inflammation
+ab475995-9963-4d63-8e9c-e7d913b7999c,"['colon', 'inflammation', 'growth']",inflammation
+c14e5255-c5eb-4a17-8efa-803ca74e6731,"['esophagus', 'blood']",
+44df8be6-b337-41a2-a991-08b33905507e,"['stomach', 'pylorus']",pylorus-normal
+d64b8932-c613-476c-a5ee-ae51d75451ad,['colon'],colon-normal
+7854ec4c-8225-4ad2-8455-48b432666490,"['stomach', 'inflammation']",inflammation
+d10e3d77-829e-4155-a949-dd259222c9bb,[],
+4011caea-56c7-4e2c-95d9-1fbf3fc2b578,['instrument'],instrument
+03f08cc2-d7ce-47c9-9533-1bc6db3b79d7,['instrument'],instrument
+5fd9a4ff-f8c1-490a-bacc-e0dd3af5f13f,['instrument'],instrument
+56659953-6579-496f-b2aa-b61b48b57371,"['stomach', 'polyp']",polyp
+cd6ea4f0-0719-4a5a-b5c9-bfbfd66e41b6,"['stomach', 'polyp', 'blood']",polyp
+e7a44e31-a81a-44a1-a055-dbf55add980e,['polyp'],polyp
+68601530-2f22-4679-baf3-70e48b38d928,['polyp'],polyp
+e7678ad8-499e-4103-bbdb-7b27c68e4892,"['polyp', 'blood']",polyp
+eb1223fc-57a1-4fdf-a559-fdfda8e126a9,['polyp'],polyp
+1164d174-d3ff-4b28-81b7-fea18cc22c32,['stomach'],
+2fecf816-d990-4a43-84e8-9ffaec36a00a,"['stomach', 'polyp']",polyp
+3cff94fd-8e32-4b4c-bf72-1bf0f9bc7426,"['polyp', 'blood']",polyp
+643f0317-5cf7-4a31-8b9d-c3426da54451,['polyp'],polyp
+607b3d4b-325e-4389-9699-fcea1f285fed,['esophagus'],
+9965797e-ea00-4d36-8b14-0004a9267509,"['stomach', 'instrument']",instrument
+1fcdb978-fdc7-43be-9dde-aa343d9f98d3,['pylorus'],pylorus-normal
+cc109b85-c266-49b4-9804-f3f89335d724,"['stomach', 'polyp', 'inflammation', 'instrument']",
+dc7fafa9-5907-42f2-85e4-a8fd7a6e5d6a,['duodenum'],duodenum
+fb2df039-bab7-41dd-b1ce-cb8caeb6ebef,['pylorus'],pylorus-normal
+2f8ef0e5-5fd3-4315-82a9-870f8d7d8bc4,[],
+0d56c76c-f4cd-40c9-974e-7eff603640e8,['esophagus'],
+19aa2c70-e587-4801-a589-b56650a9a9bc,['polyp'],polyp
+7f059bab-00cc-49ff-933b-50108bc9180e,['pylorus'],pylorus-normal
+cd6796a3-e886-4bda-816f-a41c1b87d123,"['stomach', 'polyp', 'instrument']",polyp
+8b89af97-11c2-417a-9b10-349d83f4ca6d,"['esophagus', 'instrument']",instrument
+1b26f2e2-57ce-4325-9fb6-26625cd4da81,"['stomach', 'polyp', 'instrument']",
+f477f945-bec6-4787-9d9c-07fee163d656,['stomach'],
+eedf2cbc-e417-4875-b177-abcfe22eba3a,"['stomach', 'growth']",growth
+220a2925-2464-4d3f-aee3-b55f182c409f,[],
+49fd5afd-b6d5-4c41-a5fa-0085c365241a,['stomach'],
+f9b12bc9-a78a-49d4-93a5-b07dcc16c89b,"['stomach', 'polyp']",polyp
+ecb0f2ee-35c2-4ef9-9e7b-c0a39516b7be,"['stomach', 'polyp']",polyp
+7d31a468-234c-477a-948b-05719c58626f,['stomach'],
+57a3a586-1967-4548-8fe9-6dc9d2c47fe2,['esophagus'],
+e94cb97a-2bf0-490d-978f-6abf5f0d1a21,"['stomach', 'polyp']",polyp
+c2c4242f-be5b-42d1-bc7f-04983b622ed3,['polyp'],polyp
+e38ee730-3f48-4b67-b0da-495f914b1c10,['stomach'],
+5878a1ef-2ca0-41f7-b411-537a59ca8985,[],
+59c114fe-e45b-4066-bf7e-6153b5d7b224,['pylorus'],pylorus-normal
+77b82a88-1877-4348-a214-0048c105da6a,[],
+785b0265-b0ee-4a14-8ad2-50ee5fe01165,['pylorus'],pylorus-normal
+e7eb0f7b-7fc3-4873-a435-29425139bcf0,"['stomach', 'instrument']",instrument
+2bf65b34-d17d-4b26-ae93-eccb5982b83b,"['stomach', 'instrument']",instrument
+c83ef76d-8814-4e5f-b471-43d04fe3e262,['instrument'],instrument
+3ec4c0d6-72d6-46c7-b58f-739ed1525e65,"['ulcer', 'instrument']",
+6b4e4a40-cfa5-4336-9833-c017fbe83182,"['inflammation', 'instrument']",
+904932f5-4a8e-467f-9a39-6c736b5ab1d5,"['esophagus', 'z-line']",z-line-normal
+79c093f7-340f-4f2a-93c5-1418d0438517,['pylorus'],pylorus-normal
+31ea63f2-777c-4a74-897a-96050ef09456,[],
+62e211f2-029e-4cf6-8147-4c05d4a64b31,"['stomach', 'ulcer', 'blood']",
+cd9b2a2d-073b-4b63-a7bf-a34baffebee9,"['stomach', 'pylorus']",pylorus-normal
+9f165151-8da1-4ccc-a893-dc8242f753d8,"['stomach', 'pylorus']",pylorus-normal
+3778f698-dfd6-4991-b757-edd5b3af1877,['foreign-body'],foreign-body
+daa988ce-540d-4c2a-9f9d-79c3c87f2235,['pylorus'],pylorus-normal
+d96958e0-2562-425c-b811-d34f617f69ef,['pylorus'],pylorus-normal
+a923801a-314d-4803-9db5-f17912357462,[],
+300997a3-b711-487d-9921-68b33b0576d4,"['esophagus', 'z-line']",z-line-normal
+4bd6e87f-78fb-476a-9a86-125bb1fbeb6c,['esophagus'],
+65454ae4-0ee5-4db9-b38a-8e9a94eb6109,['pylorus'],pylorus-normal
+4fa2bef2-cd6b-4a9b-9166-ffc40a1707e0,['pylorus'],pylorus-normal
+a885ee14-84f5-44d2-8aff-7cf605724d51,"['stomach', 'fundus', 'instrument']",fundus-retroflexion
+39439d32-a636-4ab1-99f7-dbcd4706ded2,"['esophagus', 'gej']",
+e00760b7-b4d8-4f75-80cb-fd660d22623b,[],
+e13c86b5-d9c2-4735-b759-8a61a6e33c5c,"['stomach', 'pylorus']",pylorus-normal
+149c8ae1-4113-4184-9939-90329ef75711,['instrument'],instrument
+e1b00b52-e3fd-41e7-9b3b-d03198ee1afb,['instrument'],instrument
+ffc98883-656a-45e0-8fff-1f9d8c7b7cb5,"['stomach', 'pylorus']",pylorus-normal
+dcde679f-ea46-4306-a325-b59e103cb1b6,['esophagus'],
+2f16976a-d087-4051-8919-c6b05a2c7c54,['esophagus'],
+406713e6-39bf-4619-93b3-001e414778ef,"['esophagus', 'inflammation']",inflammation
+a30ecfd3-2b92-4385-b07b-66fa4a152504,"['stomach', 'pylorus']",pylorus-normal
+8632fa4f-f849-4be6-be47-a9f9a61a8c3e,['colon'],colon-normal
+ca24cd26-ec62-4cd4-a567-43371083e086,[],
+b7c71303-07bb-4547-9e7f-575666b2c7d3,['colon'],colon-normal
+11aad078-6be1-41b6-b0d8-ecde96b75cda,['stomach'],
+ea0a072a-6b39-4cba-a63c-0e61361c4e6a,"['stomach', 'pylorus']",pylorus-normal
+0e7a5698-a10c-44a9-bcbb-e644e035897d,"['stomach', 'instrument']",instrument
+90201141-8dd0-42d1-94a4-80efed194e46,"['stomach', 'pylorus']",pylorus-normal
+17d95aa0-dc37-44b3-b70f-aba14934c342,[],
+3800f7fd-c691-4191-a717-44b78f20b88a,['z-line'],z-line-normal
+8abe5cea-d357-41eb-83b4-11070848a169,[],
+3437dffb-62bc-4c7a-91b6-ddb606086b65,"['stomach', 'pylorus']",pylorus-normal
+f743742e-622b-45d7-b72f-8470d10de4bb,[],
+76d6748d-fdfd-463f-aa88-c748a1afa5ea,"['stomach', 'polyp']",polyp
+91da3d74-8c29-4cd1-aba6-39686f3e5e16,['z-line'],z-line-normal
+b0275d10-ba05-483b-8552-973f4944a0f2,['pylorus'],pylorus-normal
+542ac831-6539-4c04-92e8-88b493559563,['stomach'],
+65be46d8-1540-4940-aa86-9107f37a7d9d,[],
+15aa735d-9107-4bf9-a3d4-d77a8de049b8,['esophagus'],
+255ec5da-49ba-41eb-88bc-130984faa347,['instrument'],instrument
+e4b9a636-faad-4b43-a1b5-cbf99e439ed0,[],
+757cd412-c2eb-4606-9791-7cf15eaf2fd6,['instrument'],instrument
+669526ea-4fd7-43fe-82cb-11f41d1ff6d4,"['polyp', 'blood']",polyp
+3276fb0b-929c-4b8c-a45b-b13e5f80246e,['polyp'],polyp
+6e995d8b-eddb-4a8e-9c09-a33eca73d86a,"['pylorus', 'polyp']",polyp
+2cd5de12-f484-41db-80d5-07fc389dfe36,"['gej', 'z-line', 'inflammation']",inflammation
+4965b435-5a0e-4c1b-adcc-3ccd7d881c64,['stomach'],
+f27c02c2-2633-4af9-aee3-e2603591e649,"['stomach', 'pylorus', 'instrument']",
+144cd8cb-ece9-4005-9f9f-e12bb1150b1e,['duodenum'],duodenum
+26c6cbed-4c85-4cf8-b170-4fd652f7bd7a,['stomach'],
+3c03b455-aefc-4187-81a8-cfe6df74a71c,"['pylorus', 'instrument']",instrument
+542eb302-c0c3-4ebd-b8cf-f8b6535b3988,[],
+583b0e7c-3aed-4d0c-ab13-9655822d402e,['colon'],colon-normal
+59c73dac-a7eb-4c42-9535-77184ac0ed76,[],
+05d4afdc-5ef0-4f60-ad6c-0a71f8253b8a,['stomach'],
+60f90f90-e88a-4ece-bcbd-af74a45d6ff4,['esophagus'],
+f5a16859-83e2-4477-add6-ff8377ffc4d1,['esophagus'],
+2b5111f1-da4f-4003-9cb7-98fc997cb963,"['stomach', 'pylorus']",pylorus-normal
+04ab429b-c68d-4e62-9266-cd3c781ec553,[],
+9e8c82be-c839-4b63-bd09-de2cbf921f43,[],
+d238efb0-a3c2-4237-a6a7-4eae602ccb2c,"['stomach', 'inflammation', 'blood', 'instrument']",
+498203a3-18d7-4f84-9fb1-15caaf3f51f6,[],
+90a60099-7cfc-4d07-a2c8-0d4dd9ff477d,['polyp'],polyp
+95bc8e1d-4ff4-406d-ba50-8a1d8a42778d,['inflammation'],inflammation
+f63302b9-cf06-48b8-b3eb-1ba62029da54,[],
+9ed3c8bf-f9b0-40e7-93c1-8be48ef21ebf,"['stomach', 'instrument']",instrument
+475a30f7-57c2-45be-921b-ae6404f63734,['esophagus'],
+3c705192-05a4-4104-b1ef-3940e5bf0e9f,['z-line'],z-line-normal
+f2a03173-6cf6-407b-97ce-e7ea4de39e00,"['esophagus', 'z-line']",z-line-normal
+19561cd7-15c4-4a49-b6e7-0e83315b0e29,"['esophagus', 'z-line']",z-line-normal
+f7123823-bc28-434b-afae-3e39751e229b,[],
+7bb2395b-a150-4dfe-a19a-b3284455c5ee,[],
+d1b78d81-b6b2-40bb-a40d-7cd463c6dab1,"['polyp', 'inflammation', 'instrument']",instrument
+824483f2-642e-4ada-939c-133c62b6a5aa,"['inflammation', 'blood']",inflammation
+ea6b296f-9fdb-44ea-8485-7144f56f5819,['stomach'],
+13d90f7f-7e4f-460c-9dc0-f27c1d5121b5,[],
+590b8ae3-319e-4cd6-b9ec-0429e8b62e9c,['stomach'],pylorus-normal
+14a77810-4369-4cef-8f6d-94cab94302f8,"['stomach', 'pylorus']",pylorus-normal
+92996997-bb54-4b45-b2a4-a8e9160ceb4c,"['stomach', 'pylorus']",
+f5d13d48-b5e7-4c91-af40-8cec67860ef5,['stomach'],
+5d775197-c135-4a6f-8893-c7b4689704b7,['instrument'],instrument
+aae07e46-485d-42b1-a52e-706ade05e620,['stomach'],
+bb285538-1bfd-4d0e-b894-fbf868088b5f,['instrument'],instrument
+afa43e09-28fb-49c7-8867-a8aebb7eb8e8,['polyp'],polyp
+0ad31dd9-ffd6-47e4-a148-48d0f11afe7a,['instrument'],instrument
+2a3d06b7-80d3-4ec7-9592-4c5719665af2,['instrument'],instrument
+2ab7fb5f-b3f5-4a07-baee-6c18b88a0ba5,"['esophagus', 'polyp']",polyp
+39b8e160-4989-414f-a4a5-bae19c3d0058,['instrument'],instrument
+175622b5-b7c6-4139-b5ef-f4809d2d508d,['esophagus'],
+3bcf6137-9e22-4b99-ad4f-e1d32617d0d9,['instrument'],instrument
+3e2754ab-5a80-4364-b58f-3949c5a87dc3,['pylorus'],pylorus-normal
+709f8cb2-61e5-4e23-a365-d09b28ce71db,"['stomach', 'pylorus']",pylorus-normal
+272fc8f4-1f8c-4621-8699-1da30b7a1b49,['pylorus'],pylorus-normal
+f479b467-432d-4605-bb87-08356d62e8a2,['inflammation'],inflammation
+0cb57001-1f3d-4a07-b071-df10b06c76ba,"['esophagus', 'z-line']",z-line-normal
+de384706-5829-4a2c-9d2d-10d19f6b1cdc,"['esophagus', 'z-line']",z-line-normal
+c9b18421-56c3-4acf-a398-a9fb7cb105f5,['pylorus'],pylorus-normal
+2ea6410f-09d5-48e7-8e50-fc6370d9f4ae,['duodenum'],duodenum
+1a208674-d434-42ff-a355-229799d1d617,[],
+b527412b-5fca-4d58-bbd5-227731cb3ce8,[],
+5199e669-e285-41cb-a1a2-d3128d825557,['duodenum'],duodenum
+ee6d5479-0394-4cd2-bda5-59a3fb0396d3,['foreign-body'],foreign-body
+7932c712-c65e-465a-8c2d-d3d71f90c8f0,['foreign-body'],foreign-body
+b756efbe-8daf-424b-8af2-7a2862224797,['esophagus'],
+3c9af826-e702-4d53-a362-5f875ba8a245,"['stomach', 'pylorus']",pylorus-normal
+5c90b714-fb00-42e9-bb0b-26e483ba069f,"['esophagus', 'z-line']",z-line-normal
+2f9fc6e4-5400-4a3c-8c9a-205caf9b0851,['duodenum'],duodenum
+8ff71579-8906-4ce1-a00c-39a79d8da83f,['pylorus'],pylorus-normal
+23fecfb6-1850-4f4f-9afa-41b108541b33,['pylorus'],pylorus-normal
+eddab15e-e34d-4c45-9043-59337210daf5,"['esophagus', 'instrument']",instrument
+03f8b8fc-6758-41f7-ab17-c08967add461,[],
+113381b2-b090-4131-b8f8-74ef68f77e25,"['inflammation', 'ulcer']",
+14115ab1-baad-47f1-bf1e-dec4b3b6a1f7,"['esophagus', 'foreign-body', 'instrument']",foreign-body
+ba7fb498-5ab8-4c22-89a8-02dfc9bcc8cb,['inflammation'],inflammation
+0f0146ae-962a-4177-b48f-22c54f235c87,[],
+d68bfe29-8dfa-4574-9698-9958c12f8480,['pylorus'],pylorus-normal
+475ef01e-5f65-4dc1-9527-343e5437e315,['instrument'],instrument
+01ee35e5-3ead-47a2-827b-605c09f14365,['instrument'],instrument
+c00db0dd-a63b-4f43-b23f-e79e19c249a2,['instrument'],instrument
+200891c2-bca8-489a-8f18-34c68ce158f9,['stomach'],
+1c7ee647-6f68-4d60-9046-cef6f4368c8f,['polyp'],polyp
+5039fdd0-6bd3-4505-9836-1ec5051f9df5,"['stomach', 'pylorus']",pylorus-normal
+63701e5a-ae4f-4315-b8cb-062056347483,"['stomach', 'pylorus']",pylorus-normal
+cc2f5fd1-9015-4b21-b947-9fbca79da455,[],
+3a09443a-cb08-4da5-9268-788d0efd189b,"['foreign-body', 'instrument']",foreign-body
+5b9db6e7-a031-4f9a-9e21-d6d2f41d6a9d,"['esophagus', 'inflammation', 'foreign-body', 'instrument']",foreign-body
+ea363b2d-5ed6-44e0-90b4-0af1f52d69ab,"['esophagus', 'inflammation', 'foreign-body']",foreign-body
+6de9e3c8-43d9-48d1-9189-70c383383a97,[],
+211beba5-87d3-4f06-a380-c0a16a02eb52,['foreign-body'],foreign-body
+ab5e7da7-67d5-4c0e-8188-4582bbc187c9,['instrument'],instrument
+81482d4b-2197-44e5-bf7b-3941d7ae5b6b,['instrument'],instrument
+9e31667b-8310-43f8-8f32-259b3dbea1bb,['polyp'],polyp
+0cca6d93-7359-496b-ab88-8e251db55282,"['stomach', 'polyp', 'ulcer']",polyp
+8c57c832-5e50-44e0-b381-216c9d7bc179,['pylorus'],pylorus-normal
+79869c17-07f4-4dd5-9d12-1b28bce3371f,"['stomach', 'pylorus']",pylorus-normal
+56d13043-f3b9-4b86-a751-f68c1a0beed4,['stomach'],
+1e1580c1-df95-42fe-9a77-1c7f3788893c,['stomach'],
+9a9a4217-a503-44b5-a33e-0accd4c5528c,"['stomach', 'growth', 'ulcer', 'blood']",growth
+0687dc06-9376-43d8-959a-defccb52d958,['esophagus'],
+3590ad86-c196-4f63-a124-27b1f09f4315,"['stomach', 'pylorus', 'polyp', 'instrument']",
+393a96bc-b77a-4986-9856-67cfec9d5d82,[],
+307df530-7c6d-44e3-b5e9-a155e7755954,['fundus'],fundus-retroflexion
+eaffbed3-7a53-4a5a-9152-d81cd8158f38,[],
+5a3ee9be-7fa1-4fd4-bb61-b949fdc9aeba,"['stomach', 'pylorus']",pylorus-normal
+3f50bf2b-50ed-42a4-b6c6-e80895ab5f1e,"['fundus', 'polyp', 'instrument']",polyp
+f5170d5f-ad85-4e56-9702-658004b0a592,['stomach'],
+7f9be9a1-5387-4d09-a66f-a6c15374a7fa,"['stomach', 'instrument']",instrument
+9464ea52-000d-42d6-8cc6-95dab2b62bdb,['esophagus'],
+13d9415c-220e-46eb-a781-6928f7161908,"['esophagus', 'esophagitis']",esophagitis
+9ce101df-281f-43fc-98d4-7f5af6935a6b,['esophagitis'],esophagitis
+216e820b-3256-4e5b-86ed-85bde54ee4a0,"['esophagus', 'esophagitis']",esophagitis
+7b1ce6e4-588d-4a20-9467-883bc0b5d166,"['inflammation', 'esophagitis', 'blood']",esophagitis
+09e91013-aed5-458a-989d-5461c1a6551e,[],
+17d3cf2f-92d9-490d-8842-9d40f102b7a5,"['stomach', 'pylorus']",pylorus-normal
+b5b0e1be-b827-4b6e-9a16-545614eb026b,['duodenum'],duodenum
+db08dfe2-2808-4307-b34e-b80c470f1305,['pylorus'],pylorus-normal
+7e45e634-5017-4d53-ac7d-bdd914704cc9,['stomach'],
+04090f59-a7cd-4b04-ab64-347b261e61aa,"['esophagus', 'gej', 'polyp']",polyp
+0f85df00-ce10-43f8-9b0e-9efa00d771ec,['stomach'],
+7c0f572e-43b1-4bdd-aa4d-b2ec275b87b5,"['stomach', 'polyp']",polyp
+bb0f912b-3e5b-4f70-ae0b-07f72abd379e,"['stomach', 'inflammation']",inflammation
+843af7b5-fd8a-4044-8c61-2a892151fb3c,['stomach'],
+a64992d1-0f6e-4884-acd0-b063073517a0,['esophagus'],
+ee808a06-5c4d-4736-ab3d-291487509488,"['stomach', 'blood']",
+4e245a33-3fcf-4ba8-bf2e-5777192cf6bd,[],
+86fab056-90bb-4dcf-9d03-ffa8b17598e2,['pylorus'],pylorus-normal
+6e1c98d8-a3af-4925-9df6-e6b042688033,['polyp'],polyp
+497b6257-14bb-437b-8d4b-cf8aae4ab589,"['esophagus', 'esophagitis']",esophagitis
+c5141447-cf4a-48b1-a99e-e348e27c7d6f,"['esophagus', 'esophagitis']",esophagitis
+0d4164db-d623-462c-9586-e772d2f1df8d,"['pylorus', 'inflammation', 'ulcer']",inflammation
+ba551af6-c2cb-42c8-946e-a83bc7d5c0bd,['gej'],
+6ba63ea3-bdc9-4ada-9e23-c5235f1458b4,"['esophagus', 'z-line']",z-line-normal
+92bd86d9-940a-48d5-85d1-bd7109a1a350,['pylorus'],pylorus-normal
+53e1e951-7a33-42fd-888e-44f8ed232515,"['esophagus', 'z-line']",z-line-normal
+37bfb778-67c5-4814-b971-bddb8b8008ee,"['stomach', 'pylorus']",pylorus-normal
+d2618716-b84f-4e29-8afd-7621a209b6ad,['duodenum'],duodenum
+ad0a0a70-d56d-48a0-9ca9-63c8aa953829,['stomach'],
+b9e83381-ec3a-488d-bf8d-abd91a3c3a59,"['esophagus', 'gej']",
+58bbd4db-b4a4-456c-a56a-9bfc24ee05d2,"['stomach', 'pylorus']",pylorus-normal
+9c7808a6-77a2-4b96-b964-cc2b9de70b65,[],
+0ebef209-e600-40f3-81d6-9f6b53b0dff8,"['stomach', 'instrument']",instrument
+9c44ef2a-2aaa-4f4a-9796-eef15091a89c,[],
+c8f524a8-4577-426a-8a5c-694e08f0d3d6,['stomach'],
+588b7d2a-0306-4c4b-ba36-70743844b606,[],
+478fd436-4558-4418-b61a-d194b16e9aa3,['pylorus'],pylorus-normal
+8440fc36-eca4-4df3-809d-08b1c1ce2fb2,"['stomach', 'pylorus', 'growth', 'ulcer', 'instrument']",
+63ecc007-1357-4c6b-85c9-2bf0dc03a931,"['stomach', 'growth', 'ulcer', 'instrument']",
+4e7de82a-0fc7-41fa-888c-83c451c7b3ce,"['pylorus', 'ulcer', 'instrument']",instrument
+5ffc52c7-1c64-410d-8018-8babe6966f42,['growth'],
+68a55154-4e1f-4da2-bd65-d5681227d8a7,"['stomach', 'pylorus']",pylorus-normal
+aaba18e7-2566-4818-b521-c90af81f4318,"['stomach', 'growth', 'blood', 'instrument']",
+0cf7e494-341e-4376-9bfa-eb11d97bbfd9,"['inflammation', 'growth']",growth
+fb0e3674-21f4-4168-a8ca-7de6ea080623,['instrument'],instrument
+e4339423-4d2c-4864-a597-31d236db9386,['gej'],
+0c1d6fa8-cd4d-4189-92f0-dbef9c81647d,"['esophagus', 'gej']",
+c12e0b81-2420-4423-b2e6-d83549718af8,['stomach'],
+34e5ea14-7e57-4fd2-aa21-8636faa9dbf0,"['stomach', 'instrument']",instrument
+34fb9bff-e1fd-45f3-a9d0-214bdc8306ca,['instrument'],instrument
+a1a3c0f2-59c6-47b3-a2d0-7e159807742e,['pylorus'],pylorus-normal
+c13369a4-5d03-43dc-8284-db5b1d73c50e,"['stomach', 'instrument']",instrument
+0b9c1336-952b-4a20-b6be-226b1a6f9a5a,['instrument'],instrument
+6fd027cf-3320-4f5b-977a-26d063c6d482,"['stomach', 'blood']",
+2e7a79c3-3230-4719-838a-7636eb85fde0,"['stomach', 'pylorus', 'instrument']",instrument
+3acb6044-7ea0-41af-ae01-ce2b04e86f53,[],
+cfa8c7c7-d3ba-4a38-9d22-f0698e9da912,"['stomach', 'instrument']",instrument
+c7a28609-b530-498a-982d-45f0d79b8307,['stomach'],
+1d89c700-cd7a-42aa-bf9d-48ab9d5e8c22,['stomach'],
+6210e76c-776e-42ec-a012-14407ca1c7e3,['pylorus'],pylorus-normal
+c8316356-4822-4729-b2df-317e98258703,[],
+913a3e62-3b27-409e-8018-4cea626da62e,"['stomach', 'pylorus']",pylorus-normal
+ae9c75fc-bde4-44fe-93dd-9926d28d536c,['blood'],
+34e738dc-3619-4ce5-9cd8-84317dbf3656,"['stomach', 'pylorus', 'polyp', 'instrument']",
+37e7c49d-f456-4b7c-8178-6a949702c571,"['stomach', 'pylorus', 'polyp']",polyp
+99fe8b5b-6885-4431-bc8f-2a00f2969c31,"['stomach', 'pylorus', 'polyp']",polyp
+e93704bc-099a-4e2b-a629-25035c554024,['stomach'],
+7c185ea3-07ea-44b3-9dfe-3b50f4457c2e,['stomach'],
+ec06fd8a-ac07-4642-8253-fcfa2da90999,"['esophagus', 'gej']",
+a6c2ad0e-22ba-4a1f-a660-11825372f5a6,"['stomach', 'pylorus']",pylorus-normal
+2f163fd9-dd7c-435e-addf-f8420a8a809a,"['pylorus', 'instrument']",instrument
+201cebc7-edee-41ec-a95b-685b0c84197d,"['esophagus', 'gej']",
+87e30d0d-bf6e-4c17-8906-797da7d40f0a,"['stomach', 'pylorus']",pylorus-normal
+ec32fca8-0a43-4877-8c3e-15ce2ae1f914,['esophagus'],
+0a80ac4c-1b25-4786-83e9-783b3d1103e5,"['fundus', 'instrument']",fundus-retroflexion
+a71be938-a0a7-4996-a140-3012f18ee53a,[],
+4903e6f1-83f7-47e8-aafe-ae48aa5d1094,['pylorus'],pylorus-normal
+e8c5e68d-a0ed-43ff-a3db-cbc994f68309,[],
+c3e27d0e-dac1-44e1-bc9b-d33db4a67c42,['esophagus'],
+605334ee-9894-41be-9a66-29a518685518,"['stomach', 'pylorus']",pylorus-normal
+fe5a4e3a-e62c-420b-8aac-65147e190e05,['stomach'],
+774307c8-62e9-4fda-82b1-7f561ba6bc3e,['gej'],
+d3780161-d391-42f9-82bc-d00c143fb99d,[],
+2e228d01-8ff8-4eed-8926-0690cce5ea0f,"['duodenum', 'polyp']",polyp
+d59fa460-4f16-4d79-bffd-d9f2cc0e2100,"['stomach', 'pylorus']",pylorus-normal
+8a5e1c4f-e410-4863-904a-464e40164693,"['stomach', 'pylorus']",pylorus-normal
+f65254c2-b1f2-464b-8e1c-8ce8e29f54c8,['stomach'],
+9e321695-5f3a-4e9b-8b60-7ddc5d3e37d6,['stomach'],
+8e8605c1-f4c3-4a14-b4aa-0b80b986c280,['stomach'],
+bd281478-9a9b-4d54-9728-7ba41b6b971a,"['stomach', 'pylorus']",pylorus-normal
+a1472d96-9bff-4410-88a6-770482c6c8f6,['duodenum'],duodenum
+c5dc1bf9-aed6-41ac-8b46-e4d566370f7e,['stomach'],
+b2ad0d9f-5380-4263-a6a1-567d5bab98e2,"['esophagus', 'gej']",
+c50b3646-4dd4-4d00-8cb0-9b6f9e28c0ec,['stomach'],
+104cb2a6-f6e4-4fbc-a11f-49a59f9358b0,"['esophagus', 'gej']",
+1ea8077c-1482-4741-b561-516c3da53ec2,"['stomach', 'pylorus']",pylorus-normal
+65e6192d-1aa4-47ee-9008-59d2f4c1686d,"['stomach', 'pylorus']",pylorus-normal
+6c058ba8-3e57-4cff-ac0d-3d1a4bda0952,['stomach'],
+4e61bfbd-f375-40d1-9025-1e887beb4252,[],
+0cd47b9c-8dd4-42fc-9883-2d71eb91aafd,['stomach'],
+12d1aa2e-173f-4216-8743-20f91d95e543,['pylorus'],pylorus-normal
+f9c7e44f-e10d-4fa1-8c00-ced2b0e7d65d,['polyp'],polyp
+172f3db4-9800-496e-8c93-eda83c5af5f3,"['stomach', 'pylorus']",pylorus-normal
+6193e53b-a506-4652-ac92-13414c77e503,"['stomach', 'growth']",growth
+8cd90e57-ee9f-46bb-956f-89a70200a79c,[],
+12ee396a-e344-4324-87ef-000f1013bb2b,"['polyp', 'instrument']",
+aea95dca-6aca-46e9-8580-ff4f99e234e1,['instrument'],instrument
+6490f567-c746-427b-a46b-879cb447c741,['polyp'],polyp
+1c10abb7-2e28-4cfe-add9-50e1f1c3df43,"['polyp', 'inflammation', 'ulcer', 'instrument']",
+a2c8f55f-4466-4aa0-86c6-25adc31c00d4,['polyp'],polyp
+40826a2f-3bbe-4eac-a6f9-ac1fe85211b6,['stomach'],
+e2979622-b12f-4521-9317-8477a789f9b0,['stomach'],
+1c97fb77-d14b-4ee9-8d5e-d8410eefbe5e,"['stomach', 'pylorus']",pylorus-normal
+eb4e19b0-a5be-4cf7-9845-a84cd4e02012,['foreign-body'],foreign-body
+0f7fe90d-1738-4d61-8a6d-c083ee04587a,['esophagus'],
+5a260fdd-33cc-4440-9a24-2e5f82c76b0a,[],
+f9b378c2-5792-4ab9-97ae-976ca9e3e873,['esophagus'],
+2527d30f-9042-4f30-9491-4448d97a4a08,"['esophagus', 'gej']",
+40aef8d2-4c76-4dcf-8ba9-7c2ac66f0049,"['stomach', 'pylorus']",pylorus-normal
+6245d1f2-1b24-4d48-8f3b-26fbff618c13,"['esophagus', 'gej']",
+bf13f292-4086-414d-b800-6c7669be3b51,"['stomach', 'pylorus']",pylorus-normal
+18a96114-c866-40b2-8678-3c29b2381f58,['foreign-body'],foreign-body
+3a6ea352-6416-4ed9-a27c-63947c6808e5,"['stomach', 'pylorus']",pylorus-normal
+83426317-f30a-45cd-9b2c-d8d680be77b9,"['stomach', 'pylorus']",pylorus-normal
+b75d6479-bb25-47ed-8702-294fd91d749d,"['esophagus', 'gej']",
+188f393e-c0cd-4003-adbc-f379b26c517c,"['stomach', 'pylorus']",pylorus-normal
+853be57e-0642-4350-bcb3-fd8c8678642f,"['esophagus', 'gej', 'ulcer']",ulcer
+cac78f89-de5f-4709-8697-7738fbf4a2e3,['stomach'],
+b5a475cc-6652-4076-8979-b46de1314d00,['instrument'],instrument
+d4514c38-5b0f-4d4c-a865-6b58f9563d3e,"['stomach', 'pylorus', 'ulcer']",ulcer
+f10b5a8f-6afe-460a-b5cf-5835f3de361d,['duodenum'],duodenum
+82d29ee3-3286-45ea-a46c-a2a7720b62a5,['stomach'],
+7638445a-817e-4afd-9fb5-15137801e760,"['growth', 'instrument']",
+211b382b-ee2b-46b3-a8ce-03345dd0018f,"['growth', 'instrument']",
+0040490d-084a-452f-b1bc-128e34780fc9,"['stomach', 'pylorus']",pylorus-normal
+9c702fef-0811-4aac-9829-4db826166cd2,['pylorus'],pylorus-normal
+2195ada3-0166-4fa1-8005-78907f5379c9,[],
+36efe17e-200f-4763-b789-9816bc9ca2f3,"['stomach', 'pylorus', 'instrument']",instrument
+c0500145-d1c0-4734-8d1b-22a6063495da,[],
+268d1434-59fa-426b-b6ed-0389c04a498d,['pylorus'],pylorus-normal
+c4529ef2-a685-43af-93a5-e7c6ace55aa7,['instrument'],instrument
+720bc395-db7b-4bdf-9c83-5dfbc8cb5dd1,"['stomach', 'pylorus']",pylorus-normal
+61d7ee60-e8ef-4028-a1d6-803eda27a640,[],
+6422712d-03e7-4a28-bec5-275cda35478a,"['stomach', 'pylorus']",pylorus-normal
+cd2130eb-b3a5-42e3-82ab-c49712e3eac1,['pylorus'],pylorus-normal
+cc19f153-40bf-4f68-abba-e50406363e7a,"['stomach', 'inflammation']",inflammation
+980cb631-6a2a-417d-8cc4-176e92acebce,[],
+38fe8c68-a301-4790-be25-5b04c8e36055,"['stomach', 'pylorus']",pylorus-normal
+f44450a4-812c-4660-88eb-7ec2bc78209d,['polyp'],polyp
+bbe1f451-68f0-484e-8168-8bb5c9e021d5,[],
+b36282e9-92d0-44c1-b135-a3b4ebe96108,[],
+bb07adc0-2356-4256-88bb-f70f90764dca,"['duodenum', 'instrument']",instrument
+fd52a980-aa68-43f4-8962-3a39aa99e2fd,['instrument'],instrument
+d2ec2f1e-ddd7-4797-8311-bb1e13fa3328,['instrument'],instrument
+3794482c-94f9-4522-993b-68e489dbc6e0,"['fundus', 'inflammation', 'instrument']",fundus-retroflexion
+37e50e13-ead0-4696-be3d-adb80b61f979,['instrument'],instrument
+b72dd4e4-5135-401c-af9a-9a2344bb9f59,"['stomach', 'pylorus']",pylorus-normal
+83ef3432-ccdc-4a0c-ae96-5d9e777a8745,"['pylorus', 'polyp']",polyp
+00b01443-30d3-4dd5-bc0e-141f4a2c1f66,"['stomach', 'polyp']",polyp
+b3cefa99-3a0b-49dd-b150-dcaf1222d043,"['stomach', 'polyp']",polyp
+4e33c8e9-8f25-4d1e-982a-92d781684a57,"['pylorus', 'polyp']",polyp
+397e6a19-d9a8-4629-96d6-b091e2094f61,"['stomach', 'polyp']",polyp
+72af040d-221e-481b-8494-625340804326,"['esophagus', 'instrument']",instrument
+759d5ffd-a5b4-4635-96dc-ed6bf544d4da,"['pylorus', 'instrument']",instrument
+4cec8229-e86c-428b-a989-d91a94112c69,['polyp'],polyp
+e8652570-c73d-4dfc-8ced-2641a1c20bb1,[],
+e8b269bd-9030-4162-ad91-4ba76ee84589,['stomach'],
+2b60adcc-fa9f-4d47-9364-157d15d5195c,['stomach'],
+2f7434d3-9f76-46c4-8124-7a95bb0b279e,['pylorus'],pylorus-normal
+e10d4219-9204-4957-ada9-6edaa9cbb395,['pylorus'],pylorus-normal
+f7f51747-b223-44cf-956b-f0149a445abe,"['esophagus', 'gej']",
+1ea57c11-1f8a-44cf-9bd7-e28d5262ab32,"['inflammation', 'ulcer']",
+624df922-b30f-4c43-89af-cb436a449280,"['fundus', 'instrument']",fundus-retroflexion
+49bda9be-0e74-4f2e-8cd9-29ccc9a5aeb4,"['pylorus', 'ulcer']",ulcer
+a6b4c160-f9ee-41de-b9fa-f183ea1b0e11,"['esophagus', 'gej']",
+f17309fb-3762-47cc-8e5c-17fd36ca4c43,"['stomach', 'pylorus']",pylorus-normal
+dce3020d-7691-4834-9595-8dfb7af389f3,['stomach'],
+c2f35361-e4e3-4ce2-9c15-70ae9257fb14,['stomach'],
+1ef895f6-928e-4225-857a-219f4e24487d,['pylorus'],pylorus-normal
+3e1dce12-5472-442a-95ad-0f0e0adc3d83,['stomach'],
+57f1f87c-de2e-4afe-9c64-82b78a092c25,['pylorus'],pylorus-normal
+1b0acc8b-83a9-4792-a2e5-83025669d9b4,[],
+a5178e34-8b70-46df-9896-d8b44f259f2d,"['pylorus', 'instrument']",instrument
+f82c4e16-6eec-4d33-92f3-a58da9223bc4,"['stomach', 'pylorus']",pylorus-normal
+5a818e7c-4716-4ea2-9433-7dab79bd19e8,"['foreign-body', 'instrument']",foreign-body
+1ba4db18-25a8-411c-8f25-b2886316dccf,['foreign-body'],foreign-body
+128f6251-8826-49d7-8320-609950c68fac,"['foreign-body', 'instrument']",foreign-body
+751500e4-4c0a-4e7e-9582-f2e2662e34e1,"['foreign-body', 'instrument']",foreign-body
+a182513d-bd1b-44a6-b61d-3188833b42a6,['duodenum'],duodenum
+2a29cd35-064d-4541-9852-00fa51cd56d8,"['stomach', 'polyp']",polyp
+df3fa54c-a422-419c-93bf-971b98b60ddf,['pylorus'],pylorus-normal
+3577ab30-e5d5-4078-a3f0-0df04a0b26fb,"['esophagus', 'gej']",
+5f4955cb-1a16-424f-831c-593ddb3fa1f5,[],
+2ad4ddcf-73f1-46cf-848d-b973231590c6,[],
+71fc161a-f6bf-4f63-9c2c-0de3479d3c6b,['pylorus'],pylorus-normal
+8efcf6be-deb6-40af-9625-89832ad0c27f,"['duodenum', 'instrument']",instrument
+e2258124-bbb5-4a92-bbb4-268653a63bc7,['pylorus'],pylorus-normal
+fd66e28a-61c5-4606-b04a-ee84b0a9d355,"['stomach', 'pylorus']",pylorus-normal
+44f5812f-7473-4b28-8f7e-28ec85ab28e9,"['stomach', 'pylorus']",pylorus-normal
+694bfa5a-1dc9-46c5-b68d-fe3566810bc5,['pylorus'],pylorus-normal
+5c56f35e-8e4a-41be-bb86-0a888c72b924,"['pylorus', 'growth']",growth
+0ddb8ea5-c2e3-41ef-84ce-27cb857e1af4,"['stomach', 'instrument']",instrument
+5c23a704-0207-4782-8b38-ea9ba98520fd,[],
+ef683017-2d8e-41a6-8aff-8c3a4e73241d,"['fundus', 'instrument']",fundus-retroflexion
+e02c4d94-1662-452a-80b9-b330dcdf6d36,['pylorus'],pylorus-normal
+0353fb25-45d0-483a-8215-29df16561215,"['pylorus', 'ulcer', 'blood', 'instrument']",
+8c7701e6-40ae-4660-80d4-b3cb57cb5a46,"['pylorus', 'ulcer']",ulcer
+ddeee59a-35ea-4500-91e0-e09c5cc045df,['polyp'],polyp
+7a92cf14-859c-4a41-b5a4-cff4bb128216,"['fundus', 'instrument']",fundus-retroflexion
+c17d0fd9-2094-4ed9-bfa0-18bee77770ad,"['pylorus', 'inflammation', 'blood']",inflammation
+6997365b-3368-4933-87f8-f0644ec77f12,['duodenum'],duodenum
+776b0032-d53b-4a15-92fb-bf83bedcf4d5,"['esophagus', 'gej']",
+e918be12-858e-4f09-9e4f-3b720940549e,"['growth', 'ulcer']",
+4f2f2fee-f723-4def-8075-45f681c9cb56,"['fundus', 'instrument']",fundus-retroflexion
+a926de5c-a254-41d7-8d35-789fa5689e0e,"['esophagus', 'esophagitis']",esophagitis
+1c2dcbe6-365f-48a0-9cdd-8f06fd1bac8b,"['stomach', 'pylorus']",pylorus-normal
+9a967bc9-dfc3-4ca6-9474-b2987ea26082,"['stomach', 'pylorus']",pylorus-normal
+62e2658c-d9d9-4f30-8570-81c3a93f8b59,[],
+ebba0a89-2091-41c1-906f-d863a09221d9,"['stomach', 'pylorus']",pylorus-normal
+8e088b32-9d8f-4426-a219-8bb0aa070900,[],
+371d20c4-6d5c-4920-b64e-b16c7da4e1e7,['pylorus'],pylorus-normal
+81732911-593c-41b3-aba3-4f438b662169,['pylorus'],pylorus-normal
+8f0f636f-de96-4201-9908-01575e528429,"['stomach', 'pylorus']",pylorus-normal
+23c613eb-1dfb-40e6-89bc-8846be7b8dbc,['esophagus'],
+5a1f1581-960f-4ba5-b07b-161fa0b036c4,[],
+9e1c3481-06de-4aad-accf-bf41f9b6e74f,"['stomach', 'pylorus']",pylorus-normal
+2a620ede-5d3c-4ce1-9b7b-6c0836453b1e,"['esophagus', 'gej']",
+dcb45d24-49d8-46cd-8981-f51bdc2d687b,"['stomach', 'pylorus']",pylorus-normal
+1b936006-a231-432b-9dde-cc2c586cfd07,[],
+0e1a461d-a85b-468e-998a-9f2e76742662,"['fundus', 'instrument']",fundus-retroflexion
+9d34c5c3-0656-4fa2-b3ed-78b3f9738b92,['stomach'],
+e85b2900-3c9a-4aea-862f-349ca75fa448,['pylorus'],pylorus-normal
+c8671894-2dd4-4da4-bd89-65b3684dd70c,['instrument'],instrument
+d1cf851c-9bf3-4a97-8ca2-9600c34178f9,"['stomach', 'blood']",
+925b39a0-57b6-4c07-931c-2d5551fe9701,"['inflammation', 'growth']",
+9988ffe9-858b-450e-b951-55575a804fc3,"['stomach', 'ulcer']",ulcer
+05da5529-6b6a-475c-a44a-a34076b92479,"['stomach', 'pylorus', 'inflammation']",inflammation
+322b41f1-56f6-42c4-b56c-ce7bf0833e25,"['esophagus', 'inflammation', 'blood', 'instrument']",
+f14bfe18-0803-4500-adda-3b6404639b04,"['esophagus', 'gej']",
+6b2d57ac-dc9a-4356-811a-75ef10704fbc,[],
+03b689bf-8790-4588-9190-b0355ecc0950,"['esophagus', 'instrument']",instrument
+5254e913-0336-4152-9c8b-b8fab1fe051a,[],
+eaaf1216-2e77-4408-bf21-2ac6953e713f,"['esophagus', 'gej']",
+c3dc8e0d-80e2-41de-a9e4-7c9c2d405636,"['pylorus', 'instrument']",instrument
+d743ccd2-fc56-4cef-be7f-b01a308dd587,"['esophagus', 'gej']",
+dd209e5b-d267-454d-89b9-bbe537615be9,['pylorus'],pylorus-normal
+ee306820-bb1c-48fd-ad05-757c4dc3deef,['stomach'],
+c3730b31-18a6-4a11-8eb9-599baa6375ef,['duodenum'],duodenum
+f47f87f6-436e-4ccc-982a-f4848046e7aa,"['esophagus', 'instrument']",
+1a920193-f771-4d18-b678-f62ba3728fde,"['stomach', 'pylorus']",pylorus-normal
+d2041b5a-253b-47f3-bad0-cb4fd9417568,"['stomach', 'fundus', 'instrument']",fundus-retroflexion
+a3ebaae6-5b1b-4562-ae7e-b585e124e039,"['stomach', 'pylorus']",pylorus-normal
+51d4b018-3304-4fae-8da7-8b3ae7505605,"['stomach', 'inflammation']",inflammation
+548a2979-6007-4c58-adee-9d36dd7fea26,['stomach'],
+a354d21e-d294-49ab-9c89-64e253c76022,"['stomach', 'pylorus']",pylorus-normal
+fbc6ef06-e83d-4eb3-82d5-3f6fc030b368,"['stomach', 'pylorus', 'instrument']",instrument
+0adefcee-6225-4eff-991b-83166fce8ef3,['stomach'],
+18fc9332-1630-4a23-85b9-5457a1321ab4,"['stomach', 'polyp']",polyp
+6f96e241-12dc-4e65-97fe-b29421ba9290,['growth'],growth
+ce79080b-7e87-4433-b8d8-21d4f4987fd7,['duodenum'],duodenum
+0180e72e-8d59-4b89-93d1-4ed92136e834,"['stomach', 'pylorus']",pylorus-normal
+88d0793f-ddf4-47b0-b482-4414f2180874,['duodenum'],duodenum
+387f9e80-0124-4258-aac8-1036f2ed7d93,"['stomach', 'polyp']",polyp
+b2f6e296-3415-4341-b1c5-bddfed9af2c8,[],
+7f1e3bdb-cd3e-4258-9e9f-0ba45de7e148,['duodenum'],duodenum
+4efd23ce-4c24-4330-ae6a-c90be207deac,"['esophagus', 'gej']",
+520bdca5-ddfb-4612-b16a-2d7347f0c971,"['stomach', 'pylorus']",pylorus-normal
+ea79887a-3194-421e-95fd-5375f94d48ab,"['esophagus', 'foreign-body']",foreign-body
+cf9ef62b-4a13-480b-8abd-2dd87d2afbb8,"['esophagus', 'foreign-body']",foreign-body
+2354dbf6-983b-44db-9373-6aa8dd27d7e5,['stomach'],
+df5d52c9-d0d8-4b36-949c-dbd44506236a,['foreign-body'],foreign-body
+263f12af-727e-47ed-a3d7-9d029ad76345,"['stomach', 'fundus', 'instrument']",fundus-retroflexion
+b4b04c4f-e018-4b86-8ab1-8bc283d3ccf3,['pylorus'],pylorus-normal
+505cf2ea-a80a-4ebf-8966-f6a73a3012b4,['polyp'],polyp
+a64ec7ed-647c-40aa-a53d-a2a0cc05791f,['esophagus'],
+68489a70-f7b7-43e8-95d1-293210809760,[],
+33551850-d753-4ed9-acd5-9f36cf158eeb,[],
+a6413c4b-f496-44bf-b4e3-b3c29950b6b6,['pylorus'],pylorus-normal
+57cf0018-c402-439b-99df-f5c85e99e4a3,[],
+05b2377e-02f7-42d4-abd4-b669e99abd2d,"['esophagus', 'gej']",
+ca7b535d-b378-4b1b-8751-48a564b7507c,"['pylorus', 'growth', 'instrument']",
+63de0d8c-e65b-4563-ad2e-ea2c7d875379,"['stomach', 'pylorus', 'growth']",growth
+5eb2cd5d-a5ab-49ad-8b02-d340f79a9598,['esophagus'],
+1bd6e9e5-15b1-4bba-956c-110ba547ee09,"['stomach', 'pylorus']",pylorus-normal
+dd35644a-2b15-49e1-adbf-09c84e00a07b,"['stomach', 'growth', 'instrument']",
+cb253926-0a35-4720-b041-1caf11914f86,['blood'],
+8c93662d-116a-49a5-8cec-0e92301b093e,"['growth', 'instrument']",
+c7e2147f-de41-4d9e-9871-b360bda72bbd,"['stomach', 'pylorus']",pylorus-normal
+e77f90b1-ccae-4263-937c-ba6a309f2179,"['stomach', 'pylorus']",pylorus-normal
+781a77ee-70e6-4c5e-9b03-f55703a18be5,[],
+978b0773-cdd8-4759-bed4-159cb5a56698,"['esophagus', 'foreign-body', 'instrument']",foreign-body
+36abc5ed-0160-4ab6-abd7-56a4e7c56295,"['foreign-body', 'instrument']",foreign-body
+434e13f5-3bdc-4dfa-9206-9f8c4122a419,"['gej', 'inflammation']",inflammation
+6306f6cd-105b-4711-9eb1-35e50a0102b5,['stomach'],
+78bf0225-73b9-4f64-aea6-59fb73fd2913,"['stomach', 'pylorus', 'blood']",
+71d881c7-4604-4347-a499-671aa1529cdc,[],
+f0e5cdd4-1f6e-4292-91b4-0c3fcc8aeeff,['instrument'],instrument
+ec876f66-195e-4f6b-af5e-f64afb9f44c9,[],
+e6847027-2719-4d9b-ab55-9edf72b757a3,['esophagus'],
+65f6f630-e22a-4d0c-aafb-ab3e43e06187,['pylorus'],pylorus-normal
+56bbc0c8-3676-44b3-8398-e8b9dea8513c,"['esophagus', 'gej']",
+76b06774-bccf-46dd-a3c7-9e713227dbd5,[],
+cd0acbe6-0ce7-457a-8fb6-a132479f5270,['stomach'],
+ccba94d4-7ce5-44dc-941f-dfe4fbbadb6d,"['stomach', 'instrument']",instrument
+5e1b6143-dbb1-4db2-8098-b64e26d298da,['stomach'],
+06bbcd63-4340-43b4-93dc-18ce8124cdcd,['stomach'],
+c7211a33-422b-43d9-bf10-d45c905f9c77,['duodenum'],duodenum
+e795750a-48b6-4ef6-9d6b-505d2432b308,['stomach'],
+e365752e-2db9-4d14-b0e9-0bcf37b583b8,"['stomach', 'pylorus']",pylorus-normal
+39ca9b5f-c59d-4955-bbc9-39fb21627e3f,['pylorus'],pylorus-normal
+a0eabe40-1e4f-4e0e-9f1b-749ade8902d9,['stomach'],
+be673eaf-6abf-4d88-8b1b-b99dbc728501,[],
+f88447fe-9aeb-4a49-a4a5-5a3a9c71b54a,"['esophagus', 'gej']",
+91305fe0-6f03-4a07-82cd-7e9b918b774f,['duodenum'],duodenum
+b3e2cbfd-d91d-4401-9000-993424b3ad5d,"['stomach', 'pylorus']",pylorus-normal
+88a1e02a-9b30-4bbc-8d8e-107e74d3e70f,[],
+d701ef24-7ab4-4c81-82d3-bf2b6992abc7,"['esophagus', 'gej', 'esophagitis']",esophagitis
+ae47da72-188c-4171-af4d-05ad44bf2dfb,['foreign-body'],foreign-body
+74c11010-c622-4a01-ae83-36f9e3475e6c,['foreign-body'],foreign-body
+1a0679df-4702-4c1a-b895-27a98cad87bf,"['foreign-body', 'instrument']",foreign-body
+8009a76e-562e-4ea3-a495-4132cc8b66ef,['stomach'],
+9068cc96-7372-429f-96c9-1a51ddc55047,['instrument'],instrument
+cb332a67-ed6f-4478-b3c0-c51dba756d6d,"['stomach', 'instrument']",instrument
+999f1c4b-efbb-4452-a8f4-1da22a419a5d,"['stomach', 'polyp', 'instrument']",
+42ec0767-a121-422a-b4a7-52829f411b07,['gej'],
+e780db54-bde1-4223-8c4e-23cb7e8c964a,['esophagus'],
+61781834-cc31-405f-a543-594194b073cb,"['stomach', 'pylorus']",pylorus-normal
+650d5558-5594-431c-badd-87fc6dad7325,"['stomach', 'pylorus', 'instrument']",instrument
+fa7252b7-b06a-4fc9-956a-cdf83962d476,"['stomach', 'pylorus']",pylorus-normal
+3d65867e-672e-467c-ba81-e5b9f352ef24,['stomach'],
+00b6aa0e-6667-4cfe-a0cd-fca4f73bdcc2,[],
+a88e8cd0-3328-4ce9-8f6a-9be18c0b417a,"['rectum', 'instrument']",rectum-retroflexion
+33e9ba3b-53a4-4b73-8086-61e545c63c13,['pylorus'],pylorus-normal
+f74975cd-645f-4361-87d1-6c633deed494,"['stomach', 'pylorus']",pylorus-normal
+8f58dff2-b82d-4424-bb19-ce3778a2a130,[],
+63c52971-38c7-4e07-833e-5af068bcc620,['stomach'],
+f89245c0-cc61-4757-ab2e-7ba6562cdc75,"['stomach', 'pylorus', 'inflammation']",inflammation
+7f88c5dc-f7d6-49e9-b626-62a1ff3096b9,[],
+e3b5a62d-7f31-429b-828b-552465bec7ae,"['stomach', 'pylorus', 'inflammation']",inflammation
+225b41a4-6863-423d-8c14-e04ed1717bf2,"['stomach', 'growth']",growth
+5a8276c2-8fd5-48a0-beda-37d35ab7ebe0,['stomach'],
+54dd3d6a-16b7-406e-be99-d1b059636ed1,"['rectum', 'instrument']",rectum-retroflexion
+107915e7-02e9-4af4-a70a-d8047aa96e71,['stomach'],
+aa11930a-7f92-416e-b57d-72d56e76e5d7,"['rectum', 'blood']",
+ac954373-fc9f-4aa8-bc8d-e54f2984edd3,"['stomach', 'polyp']",polyp
+2d193b11-d629-4ee8-bd10-9abc005aeef3,"['stomach', 'polyp']",polyp
+13b56a04-8bb8-4624-ac6f-75ec883f6961,['esophagus'],
+c622eec0-434a-470d-bd14-f06b5c7b6479,[],
+d56671d8-e04d-4d3d-a554-fc2976af89d3,['polyp'],polyp
+e8f81410-70d6-4071-bb77-d2340f9b9706,"['stomach', 'polyp']",polyp
+c98beb3b-8d7c-4ff1-82fe-52b50b1459c7,['pylorus'],pylorus-normal
+09b6d54e-8009-477d-9270-b37478104770,[],
+b907fa90-5420-4db5-86f1-95729d871758,['colon'],colon-normal
+8320990e-6083-4dc1-912e-81652e279024,['colon'],colon-normal
+50739471-66c0-4047-b51a-c4b608d0fbd9,"['stomach', 'pylorus']",pylorus-normal
+68f4399e-467e-4f8e-88a4-0532dbfa4df0,"['stomach', 'pylorus']",pylorus-normal
+944f27c1-d3c7-461e-a736-c5df86d7ff07,"['esophagus', 'gej', 'instrument']",instrument
+7a02a852-07b9-4178-9945-794998232bce,"['stomach', 'pylorus']",pylorus-normal
+fd3f93f6-6891-46dd-a2b7-b6ff65764c51,[],
+ea7054cf-d583-40c6-9470-00eb2766b167,[],
+5b7c7b3f-6f71-44a9-a3ea-be697b227ad5,['stomach'],
+4c3e3ed5-e4aa-4b0c-823f-0391b5434cd9,"['esophagus', 'gej']",
+7462fced-56c1-48ba-a557-000d24071a36,[],
+f8103f19-78aa-44a5-9e2a-c885389a765b,['esophagus'],
+fd2a5553-8a66-4a08-96b4-f9aabacf841e,['duodenum'],duodenum
+24893a7d-f1d7-46e1-b621-f0dbee56864e,['stomach'],
+e4a7693a-c5c9-440f-aa62-c7d1527197aa,[],
+1a30c72b-003e-4761-9620-7b17eb3a808a,"['stomach', 'pylorus']",pylorus-normal
+247f0443-68fe-4d36-a97b-8c23e5b3cd72,"['stomach', 'pylorus']",pylorus-normal
+61afce69-0cec-4a6f-a4bc-b320d7ced9ba,"['stomach', 'pylorus']",pylorus-normal
+61a498c4-4b0b-4f9e-8382-71e56930ce49,['pylorus'],pylorus-normal
+8862981f-ff30-4b08-b506-7d7b54bc7080,"['stomach', 'instrument']",instrument
+2d26493a-599a-4da0-b748-8007bbfb955a,"['colon', 'instrument']",instrument
+b6f8238d-8b4d-4e8c-9933-8d9835a311cd,[],
+76ad69fc-c7b7-4425-bf21-e56815c6e1e7,[],
+67783ca3-1021-4524-81e2-26d34cb63fa7,"['esophagus', 'esophagitis']",esophagitis
+900a60eb-cd28-46fe-97ce-3cf59d042d03,"['inflammation', 'blood']",inflammation
+ad20b092-7c91-40a3-8677-b7fa9d0706f9,[],
+3ada40fe-1a30-4a71-88d3-0186639d05ba,[],
+bf023b81-ae78-4733-8db4-d27b882f4584,"['esophagus', 'esophagitis']",esophagitis
+874f5199-307e-4a54-b738-184fd203cbc3,['instrument'],instrument
+9b599ff2-7109-4deb-9b90-7b18681f5f4b,"['esophagus', 'inflammation', 'esophagitis']",esophagitis
+a565e6be-79b2-41b2-a8b3-e5fa3e675e34,"['gej', 'inflammation']",inflammation
+e98b5342-1058-489c-9f5d-d98aa8767be6,[],
+e5e859a7-216a-4d49-8cd5-9dfeba5da080,"['stomach', 'pylorus']",pylorus-normal
+5925e78a-cc1c-4d45-9768-8a0c78ff3703,"['fundus', 'instrument']",fundus-retroflexion
+a978f2c1-0044-436f-ba4c-0cdde2f18c15,"['esophagus', 'gej']",
+a042babe-7c39-40ab-a83a-4a81a5f5e7d3,[],
+645c5b97-01ec-4f1c-ae18-6f707c7482fc,"['stomach', 'pylorus', 'polyp']",polyp
+4efb0389-3ac2-447b-ae7d-8243be8d0818,"['stomach', 'pylorus', 'polyp']",polyp
+05996c60-056a-4bfe-a96d-17f7067e09db,"['stomach', 'pylorus', 'polyp']",polyp
+5d91bae5-c2e7-452d-af41-27fca5c428e1,"['stomach', 'instrument']",instrument
+40161856-9dd5-4e5b-9e72-2f0207b1e217,"['esophagus', 'gej']",
+e46314f4-a6e4-489b-a697-97ec3a50d33e,"['stomach', 'pylorus']",pylorus-normal
+9757864b-886f-4191-977f-6367cf244d93,"['stomach', 'instrument']",instrument
+36afb240-bd8c-4fb1-9402-43d88509bc6f,"['stomach', 'inflammation']",inflammation
+cbd46f25-4322-47e8-abcb-d991d6a7ad1b,[],
+778eff0c-2c7b-4e58-bfeb-8147c91a4d6f,['stomach'],
+df8f3e4f-6c03-4412-b9f6-4b5a31395122,['stomach'],
+e06d27d5-e70d-42ff-bb79-6737d4242e32,['duodenum'],duodenum
+66393f10-ebc8-4767-89f3-31b1db5acfb0,"['esophagus', 'gej']",
+f81396df-11f2-4c82-826d-39a7317c9f8c,"['fundus', 'instrument']",fundus-retroflexion
+f33d250e-280b-480d-8875-52453d664e42,"['foreign-body', 'instrument']",foreign-body
+b9a64831-5f0b-4c65-a021-cdfbc63df5ea,"['stomach', 'pylorus']",pylorus-normal
+d25e7a13-2d37-4086-ace9-e5c952e16106,"['stomach', 'pylorus', 'growth']",growth
+a702a8cc-f7e7-4dca-8a70-1f9b1ed4ff4c,"['pylorus', 'ulcer']",ulcer
+c684817f-b2c9-4733-8574-e4ffdc89a74c,['duodenum'],duodenum
+ae2de459-e8aa-4ac2-9650-9f0016d2717e,"['esophagus', 'gej']",
+d71dcfd1-bbbd-4140-9b23-0f70b7348c57,"['stomach', 'pylorus']",pylorus-normal
+8760ca98-1f6e-430f-b109-1729532dfe03,['instrument'],instrument
+c32a9db3-55ee-4b4f-a67a-846f0783a932,"['colon', 'instrument']",instrument
+fcbc136b-9d61-4ddf-87e7-c5479ac49a56,['instrument'],instrument
+567be6ad-e64d-4e5b-856c-83d08e497e8a,['colon'],colon-normal
+c970083c-bbb6-469c-9e09-a629593e9833,"['fundus', 'instrument']",fundus-retroflexion
+16782161-286c-4b68-b50c-f0f4994f4658,"['stomach', 'polyp']",polyp
+84b1c7f6-8171-4c67-aa80-a215cebc1609,['esophagus'],
+9e43aa18-35b5-471c-ba22-aba35e3b6ed3,"['stomach', 'pylorus', 'polyp']",polyp
+0b57943c-90c5-4345-9405-15696bf17645,"['stomach', 'pylorus', 'polyp']",polyp
+ee8acb4e-fbfb-4517-8901-bbe02bc0a1a7,"['stomach', 'pylorus', 'polyp', 'instrument']",
+4a942dc5-b8c7-4432-94be-83c82b6c2c0d,['polyp'],polyp
+09c43cdf-57e0-49d7-a91e-efc5a8e71878,['polyp'],polyp
+cc68f9e6-13b9-4a73-9233-96c1990b7cee,['pylorus'],pylorus-normal
+0180c83c-cd0c-4de3-a4c8-fb52e038b760,"['esophagus', 'gej']",
+397f5562-363b-49ea-b34c-5c89e08094f5,"['stomach', 'instrument']",instrument
+5f5002f9-487e-4f8e-9e51-d98a636cedf3,"['pylorus', 'polyp']",polyp
+68de4889-e45b-47a6-b43b-f073f506d080,"['stomach', 'pylorus', 'inflammation']",inflammation
+bb269cb9-8d95-4e95-bcd9-50b0fcb05934,"['stomach', 'pylorus', 'inflammation']",inflammation
+eef6466d-8da5-4e3c-aea4-994c3abf7f14,['duodenum'],duodenum
+1b13d49c-9f1c-44c3-b69f-5111f7f6870e,"['stomach', 'pylorus']",pylorus-normal
+f870dc91-04eb-4946-ad13-8ae452cbebca,"['esophagus', 'gej']",
+a42219a1-1a1b-48c0-be52-c93f064a1e31,"['esophagus', 'gej']",
+b6a4d9ae-b2af-49a2-a6bf-e94feca80600,"['stomach', 'pylorus']",pylorus-normal
+baa801a1-ceab-492e-8594-4fd48e40cdf7,"['stomach', 'pylorus', 'instrument']",instrument
+1220163c-cdc8-44c0-91a0-12b260ef0699,['foreign-body'],foreign-body
+0a61eaa0-cb5e-43b9-9fe1-6647087b9697,[],
+5d77cde5-077f-4dee-9ba2-d923ebbb3774,"['stomach', 'inflammation']",inflammation
+175a62da-8ed6-442e-87c5-0251047a7bc6,"['esophagus', 'esophagitis']",esophagitis
+b88cbe4f-e438-4d7f-8dec-df220aea334e,"['stomach', 'foreign-body']",foreign-body
+61f17b41-87b8-43b0-bfb2-95d061a8b2e9,"['stomach', 'pylorus', 'polyp']",polyp
+e523ef75-e42a-4e24-a682-f805e681e473,"['stomach', 'pylorus', 'inflammation', 'ulcer']",
+8956c0f9-9bc6-401e-bcb3-497bf9061e35,"['esophagus', 'gej']",
+e2200539-7276-4b60-afec-e531e9864e83,"['esophagus', 'esophagitis']",esophagitis
+c2532635-2eaf-4a48-92cb-794d6944cc94,[],
+4452e505-1d0f-4c3f-a254-38a7a0835793,"['esophagus', 'esophagitis']",esophagitis
+51346d4c-a1cf-4444-a296-d8d799a21a70,['esophagitis'],esophagitis
+15565656-13f3-4b1c-bfee-cf291d357b9d,"['stomach', 'pylorus']",pylorus-normal
+3ad1110a-3036-4228-a953-6aaedf11da70,['pylorus'],pylorus-normal
+0156c518-6b8c-41d1-83e3-0fa77430f133,"['esophagus', 'gej']",
+2620c19b-28ac-48d4-b6a4-f412d077bc31,['pylorus'],pylorus-normal
+a1949f57-1cde-412b-b3a1-47113f74c43c,['pylorus'],pylorus-normal
+cf2aa104-7867-4c5e-b817-7e7625d94d96,"['stomach', 'pylorus']",pylorus-normal
+f86ee64c-2e64-4ba3-9aa9-d0a8a087c1db,"['esophagus', 'gej']",
+0a32f9b0-e64f-412f-8d83-c31fd5e1ce81,"['fundus', 'blood', 'instrument']",fundus-retroflexion
+ea2392db-bcbf-48cf-be32-1c6505f2c7da,"['esophagus', 'foreign-body']",foreign-body
+b488f761-b2b2-42bc-bc43-a83e5804be5b,"['stomach', 'pylorus']",pylorus-normal
+980af0ee-5937-4a98-a9ad-a23615eff4f4,[],
+08ef529a-8da3-45b7-9302-5ae230fde28f,"['stomach', 'pylorus', 'inflammation']",inflammation
+44f88906-fd54-4482-870a-37900ec5c32b,"['stomach', 'pylorus']",pylorus-normal
+33979f81-dcfb-46bd-9396-3883d2358670,"['esophagus', 'gej']",
+687cb58b-203d-4512-acd6-155d86026907,['pylorus'],pylorus-normal
+20daddb2-0236-4aa2-8044-0aa7c0d615e6,['stomach'],
+07865b12-a573-4888-9e00-e3f0c00c431c,['stomach'],
+c56d576d-fa38-418f-86b3-c5fcf111f362,['esophagus'],
+d0cde73f-5c38-4c3b-ab88-70a91f5cca40,['gej'],
+8bc9f553-e2f6-4c54-a24a-55b76ff3a57a,"['stomach', 'pylorus', 'inflammation']",inflammation
+5bd11d10-ac65-4109-a1e8-a05c038081a2,['foreign-body'],foreign-body
+fc5f1492-245a-49da-8c7b-52396753e604,[],
+49a742ba-c32d-4582-8fdf-ae0dea115e06,['foreign-body'],foreign-body
+49635d00-23c1-4067-8df4-4b567cb3a565,['instrument'],instrument
+438d3c05-809d-4fa4-98c2-be88e766e82a,['instrument'],instrument
+ecbb1566-4287-4356-b095-a85b775f2c95,['stomach'],
+83ab1103-3941-48eb-8790-bb6863afc0b3,['foreign-body'],foreign-body
+d96dddeb-612c-4bbb-b3ce-27dc89f37b84,['pylorus'],pylorus-normal
+b76c0d13-c021-453a-8282-289538adae83,"['stomach', 'instrument']",instrument
+e7c3f27c-464d-4595-9f70-71d916c5863b,[],
+72dff8c6-afc3-48b0-863a-b4527626d4d9,"['esophagus', 'z-line']",z-line-normal
+ceddb5bd-4d53-4bdc-95c3-72d5e4e01857,['inflammation'],inflammation
+0964641c-b9f6-4643-a98c-0262436703a3,['polyp'],polyp
+dd00706e-98cd-4543-bacb-79ae5d182d65,['growth'],growth
+782e3cc9-5199-4b04-8165-c9a35bac92e3,"['stomach', 'pylorus']",pylorus-normal
+948249f3-8565-4c26-bde6-569e096956d6,"['stomach', 'pylorus', 'ulcer']",ulcer
+77f85928-100b-4d5a-b946-46f194bfcbdb,"['rectum', 'instrument']",rectum-retroflexion
+f991d2e8-0bde-4842-afd5-5dd2d3070af0,[],
+ba82e925-7aa3-4099-9333-59400955234d,['instrument'],instrument
+2417cfbb-6059-4835-91fc-fe46c36fcc8b,"['stomach', 'pylorus', 'inflammation']",inflammation
+ac1873a2-a1dd-4d68-951f-fde6074261eb,"['stomach', 'pylorus', 'inflammation']",inflammation
+241a8c25-600b-477b-85db-de5729c4a56e,"['stomach', 'pylorus']",pylorus-normal
+3dd051a1-85eb-46cd-8944-6caccf87a825,['stomach'],
+d12d4a75-4b9d-4643-984c-7dca25a060f4,"['inflammation', 'instrument']",
+7c7b2172-a8d3-4a69-bfc3-e97f4f7c2c90,[],
+91675b4e-074a-465e-a59e-2eece68e6a34,['stomach'],
+549ec2fb-316d-4afa-a2c3-c99493dd43bc,['duodenum'],duodenum
+b0d19ac2-b658-43c3-897a-7ebc4998fc35,"['esophagus', 'z-line', 'inflammation', 'ulcer']",z-line-normal
+7471c8db-208e-4b65-ab78-cd42f4c2ecaf,['stomach'],
+229f368d-7559-42ca-9f1f-d18f0ea351b5,['stomach'],
+e31fdd62-18cd-4b42-8b80-4804739cbcb4,['esophagus'],
+5b1636d5-b18d-4664-875d-7803b85fde01,"['stomach', 'inflammation']",inflammation
+8848be44-d05f-4cf1-9c8c-92cf5b197876,['pylorus'],pylorus-normal
+1c4fa98d-027e-444b-bf99-dda5197342e2,"['esophagus', 'gej']",
+2b48f267-96d6-4068-8b84-508d5eeed45f,"['stomach', 'pylorus', 'inflammation']",inflammation
+6f879277-7b90-4c7b-8744-6e49749973d4,['pylorus'],pylorus-normal
+06059288-e059-4f38-8b85-321268c7d24e,['stomach'],
+470a641b-18ce-4cf0-8aae-5eb117c61e44,"['stomach', 'inflammation']",inflammation
+bc6bc393-97dc-49c4-9110-47c8431638a7,['instrument'],instrument
+96dbcb6e-75a8-4bd9-bf01-9d5950219471,['pylorus'],pylorus-normal
+4d93eb8e-7d1a-46e8-9e63-4990b9d1532d,"['stomach', 'instrument']",instrument
+9971b5e3-2b73-462a-9206-ae3cf76259ec,"['esophagus', 'gej']",
+22cb592d-dc25-4134-b25a-ac0056dc149a,['stomach'],
+9d65e01c-0bb8-4b5e-88f9-91d3255c402e,"['stomach', 'inflammation']",inflammation
+77971db2-2307-4e00-85e1-221f9d123738,"['stomach', 'pylorus']",pylorus-normal
+205245f1-4107-4f8b-9da4-cb9d4bb309ad,"['stomach', 'pylorus']",pylorus-normal
+b0952519-27e0-4af8-be31-1b7d30934f5c,[],
+4136172c-fcff-491d-b073-ff46a43db3e3,"['stomach', 'pylorus']",pylorus-normal
+e283bfbf-6da1-4808-888d-4189d728a3f9,"['esophagus', 'z-line']",z-line-normal
+3dd53b64-aeaf-451d-9ffa-1f3da99c252b,"['stomach', 'pylorus']",pylorus-normal
+795113ea-df40-499b-a48d-094a1ce2b1aa,"['esophagus', 'gej']",
+b676613a-c5f0-42ae-a07c-c269c89b7512,"['stomach', 'pylorus']",pylorus-normal
+09bd34cc-4f46-45bc-9a4c-cee93ddc36e5,"['esophagus', 'gej']",
+8957a33b-994e-428e-bb72-10993a0cc05b,['colon'],colon-normal
+ee2144d7-43c8-4081-a93d-8839a7c55b2d,"['stomach', 'pylorus']",pylorus-normal
+c38a54b9-3d57-4ce5-aa1a-098e8c8f49dd,[],
+56ca33a2-79e7-4e9d-a8d4-fec5fd86d2f1,"['gej', 'z-line']",z-line-normal
+b32e1523-c260-4d09-9690-68293fe214a5,['stomach'],
+b7096146-fd76-4313-8aa8-65951ac19c06,"['esophagus', 'z-line']",z-line-normal
+0ab354e4-f0ca-49b2-adef-ff62a1895b32,"['polyp', 'instrument']",
+4c917a1b-18fe-4847-98ec-4328c83647f1,"['esophagus', 'z-line']",z-line-normal
+358dda9a-3f4b-46b3-a09c-c0dab46fc889,"['fundus', 'instrument']",fundus-retroflexion
+fa48634f-68e9-482d-8bff-a7becff0023e,"['stomach', 'polyp']",polyp
+cfe2ec54-6fb1-4c05-957d-a9729956851c,[],
+f5a8cdc5-7bc5-4b3f-ac97-7626775133a8,['polyp'],polyp
+cebe6feb-187a-49ce-a359-7d57a0b84d53,"['stomach', 'polyp', 'growth']",polyp
+f53819a8-2ed5-4679-863d-b7ae9c69c5a3,['instrument'],instrument
+bef649c7-a946-48e5-b962-11b88061a59e,['polyp'],polyp
+c642b572-d76d-4fa0-a512-de210dd96e32,"['stomach', 'polyp']",polyp
+68cc6705-f2dc-45f9-9b6a-11e908fe2db6,"['stomach', 'polyp']",polyp
+2b9ea0a4-8999-40ec-9af5-7ea9e148d2aa,['stomach'],
+d83fb1cd-7541-4603-b0f0-f43d5718c025,"['esophagus', 'ulcer']",ulcer
+e22da7c7-cef7-44f0-92e9-e20dc6d44f6f,[],
+9a33fe86-8b7f-4f6f-9737-141eeabadad5,['foreign-body'],foreign-body
+fcfe7772-9a73-43f5-b807-3e3ef3e699d0,"['inflammation', 'instrument']",
+6bb206c8-a09a-45b4-864f-2f09ac824859,[],
+6100966b-89f5-4f0f-a64b-0a0f56b514c3,"['stomach', 'growth', 'ulcer']",
+dd587e47-cbdc-442d-b561-91ca3e5badd8,"['stomach', 'pylorus']",pylorus-normal
+ad2ce2b1-a6d3-4871-bcda-ed0fead61e1c,['foreign-body'],foreign-body
+59c97a63-0540-4298-8b15-c26c97d83d30,[],
+f5f7a9cd-642f-472e-9cc4-149ca4f7480d,[],
+bbc3c907-9d39-487d-97c9-d3a74ce29e1f,"['stomach', 'inflammation']",inflammation
+1acfc157-fff7-41ba-9062-3d4b3df4d808,"['stomach', 'blood']",
+4cd021a9-3832-4112-a249-4b51c17b460c,[],
+ce6d9f98-ee95-4d40-847f-d381320bd6dc,"['stomach', 'inflammation']",inflammation
+36b51e98-a503-4149-a146-4b5c2ec5be68,"['stomach', 'blood']",
+3c2101d9-6f98-4c3b-b3b8-5f079c15cbc7,"['stomach', 'inflammation']",inflammation
+87ee09fe-8a39-4a5a-a769-aeb55fa56852,"['polyp', 'instrument']",
+3ee149cf-bf66-4f05-91b0-f581d0e57ced,"['stomach', 'polyp', 'inflammation']",polyp
+3b058541-7760-47d8-8997-40fd1c7c4d69,[],
+072f398a-f74a-4068-9af6-63ad82306d32,['stomach'],
+7f0d1bd5-8957-41f1-8e0f-d2c0863be5c4,"['esophagus', 'inflammation', 'growth']",
+25c16fde-5757-4659-85cb-287956b6f608,"['pylorus', 'inflammation', 'growth']",
+63d34904-6115-4260-b8d6-e77b6c18a460,[],
+48196588-bbf3-4c2d-b21c-eeba3b7acc33,['esophagus'],
+a30d0b79-67e3-46b3-858e-43cb31e31338,"['pylorus', 'inflammation']",inflammation
+1b2cdda7-0ea8-45a7-bee5-cff22d0c94ca,"['stomach', 'pylorus', 'ulcer']",ulcer
+7d21a8d5-18db-4b44-a134-572d806e6c21,"['stomach', 'foreign-body']",foreign-body
+85cee238-7c2e-43ac-9322-9ae822f66c60,[],
+bd87f1bd-eb01-4511-8c9d-a032a998c58d,"['esophagus', 'esophagitis']",esophagitis
+dac75250-75dc-4497-bcd9-721f98adcf0c,['esophagus'],
+e0c8206d-e4dd-469d-8235-ccc22edaccbe,"['stomach', 'pylorus']",pylorus-normal
+428f6f2c-ed58-455e-bb6c-1f497453ab58,"['esophagus', 'foreign-body', 'instrument']",foreign-body
+4fe581bd-bf28-44e0-8dd4-097357243da6,[],
+e5c2cfce-0b3c-4300-a27a-746d6171a07b,"['stomach', 'pylorus']",pylorus-normal
+38db67f6-3dd6-4195-ac33-d68538014067,"['esophagus', 'foreign-body']",foreign-body
+258dbf2c-bdce-4f16-af5f-5d1cb8ac674e,"['stomach', 'fundus', 'inflammation']",fundus-retroflexion
+44e63454-738d-4814-9098-fc0ecf8e9d8f,['inflammation'],inflammation
+95efd91a-a0ef-490a-946b-d1efda257b4e,['colon'],colon-normal
+de66be9d-a450-43bb-b376-906d5d22de5c,"['colon', 'inflammation']",inflammation
+bed0ddb2-c3b7-4f5f-b405-f17b281de268,['colon'],colon-normal
+c81f4b1a-c789-488d-b03a-a8b1a829fea2,"['colon', 'inflammation', 'ulcer']",
+fa1ae902-4b41-43e6-9f21-389127be720c,"['colon', 'inflammation']",inflammation
+49a1f9a7-5dc3-4f79-81cf-85c50f3d4f2a,['inflammation'],inflammation
+4a8bb9de-67db-4060-a97d-267c2beee3a9,"['esophagus', 'esophagitis']",esophagitis
+4f906b9f-3480-44e8-bb9e-b309e359b351,"['inflammation', 'esophagitis']",esophagitis
+621f94bd-10f9-4c61-a459-7e41368db9b7,"['colon', 'polyp', 'inflammation']",
+2948ee84-7f37-4e1d-8024-40f643ad1844,"['colon', 'polyp']",polyp
+87bc4c79-c3bc-4729-bd7c-3d33df48771a,"['colon', 'polyp']",polyp
+dc06d183-b717-47e5-945f-6f2eae0e009c,"['esophagus', 'esophagitis']",esophagitis
+9167f9c7-f695-41c3-869a-21dd2e1be30e,"['inflammation', 'esophagitis']",esophagitis
+7dd2b50f-d4e0-4741-ae47-ccdeec2b7501,"['esophagus', 'inflammation', 'esophagitis']",esophagitis
+7ed21d38-c11b-49fb-b2c5-664e5a4a5c1a,"['esophagus', 'inflammation', 'esophagitis']",esophagitis
+b1e51ba1-b761-4845-89e3-7f7b8cd982e0,"['esophagus', 'esophagitis']",esophagitis
+0a238f60-241c-478b-861b-1f9226ece056,"['esophagus', 'esophagitis']",esophagitis
+59dd7126-c285-4779-814f-15be71b108cf,"['esophagus', 'inflammation', 'esophagitis']",esophagitis
+70b9f6ee-9423-4769-85d8-28c5e1b274fb,"['esophagus', 'inflammation', 'esophagitis']",esophagitis
+134957ff-c8bd-40c8-95ce-c2dcbc6efd9e,"['polyp', 'inflammation', 'instrument']",
+b327ab9d-f40c-40ac-ae82-8de3a785b22c,"['colon', 'polyp']",polyp
+c78e1459-c9ee-429f-acf0-11d8a3dc61eb,"['colon', 'polyp']",polyp
+842fbab3-7336-4653-bdc3-6c8fd43c79e5,"['colon', 'polyp']",polyp
+c6b495a4-101b-4b33-8ceb-445a22406cb7,"['colon', 'polyp']",polyp
+3a19c714-e28c-4e52-bc25-00d020b569f8,"['colon', 'polyp']",polyp
+9cd9acdc-5503-4201-8dd2-7f86c0576fa3,"['colon', 'polyp', 'inflammation', 'growth']",
+4607d55c-e562-4307-be6c-e3271360c35f,"['colon', 'polyp']",polyp
+f2adda5d-3f31-46f5-aa0f-cf4ec1bd78e7,"['colon', 'polyp', 'inflammation']",
+9785aff0-b135-4bf3-82a3-e3a4c738a4eb,"['colon', 'polyp']",polyp
+c4955219-34c2-42d3-9373-455db20c2941,['instrument'],instrument
+ec5d90c7-b22b-40e2-927a-c8460c92c0d3,['instrument'],instrument
+f0a58491-ad64-4f77-9454-1e8a5437ddf4,['instrument'],instrument
+56725f9b-8002-4255-8dbe-c809f4b395cd,"['colon', 'diverticulum']",diverticulum
+7c1a868c-f3be-4308-986a-bffb12f7867f,"['colon', 'diverticulum']",diverticulum
+8424a74f-5f64-48e0-8f42-1dfbad9884bf,"['colon', 'diverticulum']",diverticulum
+1f646814-10b8-40a9-b0a3-ce0e6000e6c3,"['esophagus', 'inflammation', 'esophagitis']",esophagitis
+434fb83a-5c4c-433d-93e5-08551815cd4a,"['colon', 'polyp']",polyp
+c17a7eb5-a8b7-4eef-938d-d14ab50fd6a8,"['colon', 'polyp']",polyp
+ddbc6d16-e27d-4a7a-b8a7-6ae71527f566,"['colon', 'polyp']",polyp
+ae7e4d96-4132-45ec-b3a3-c4f3d2ab9956,"['colon', 'polyp', 'instrument']",
+995bce6f-5b40-40a3-84c5-b048f4db3399,"['stomach', 'pylorus', 'polyp']",polyp
+2a414010-7b62-4eb9-aacf-41d6d36fad39,"['stomach', 'polyp']",polyp
+14be9599-c482-4674-b533-2d45c63c7bc2,"['colon', 'polyp']",polyp
+17ee44b8-46e1-4b1b-b24f-ba56b71da4b3,"['colon', 'polyp']",polyp
+c68fee33-2693-459c-a35f-6c4b9be84722,['stomach'],
+f615a023-2fbd-4e14-9e76-f9393bcaf402,"['stomach', 'pylorus']",pylorus-normal
+ebfd2bf7-1316-4a01-b92a-b143335c5f3b,"['stomach', 'inflammation']",inflammation
+4d5be025-c55a-4965-b0b8-fbd071b8a5a8,[],
+a8ac7d7d-6e98-4847-8f61-7bd3400da59f,"['stomach', 'inflammation', 'ulcer']",
+d386c26f-3ee8-4e0e-a47b-4dbd4db04c0c,[],
+8d401afa-9a50-4aa3-8e17-a72765028b9b,"['fundus', 'instrument']",fundus-retroflexion
+34c56f68-38a9-47ed-8430-e586e9395d30,"['esophagus', 'esophagitis']",esophagitis
+e7bd716d-6019-4c5a-b417-3c6a461ec6e4,"['esophagus', 'esophagitis']",esophagitis
+0c9b9204-d77a-4830-8266-0745a1212256,"['fundus', 'inflammation', 'instrument']",fundus-retroflexion
+a1a25a81-360d-4b30-b3ab-66127215f4e4,"['esophagitis', 'instrument']",esophagitis
+f39104ae-051e-4d39-8555-6ba6eb4dd41e,"['fundus', 'instrument']",fundus-retroflexion
+283bdd74-4679-465f-a897-7f86cec681c8,"['fundus', 'instrument']",fundus-retroflexion
+ff5a4405-c6f2-4d43-b165-9a0bac2bc0c1,"['polyp', 'inflammation', 'instrument']",
+1b53ef74-b570-4da6-8103-5fc6baa5e574,['instrument'],
+04343f3d-7815-4add-89e6-6730ddcd9c22,['instrument'],
+49521e79-b0f6-4de6-9b09-84ca57a0e297,[],
+59c8183c-5f80-4aee-93cf-6a0007e031a6,"['esophagus', 'z-line']",z-line-normal
+65f58125-68df-4d59-9e9a-c49465d2cd86,"['esophagus', 'inflammation']",inflammation
+c23758e0-6c99-4b50-b83d-b87fe5edbb26,"['esophagus', 'inflammation']",inflammation
+cf1eb5bb-8dcc-4c20-b5ea-1fa8e19511ab,['esophagus'],
+6bc5cb68-6f48-44fb-bace-2adb7bd307d0,['stomach'],
+1cc50501-4168-4e52-a7fd-a4c010f3b1e7,['colon'],colon-normal
+99f5f4e4-f7bd-4a26-9ed0-1d2542d8294a,[],
+405cfe39-fc39-40d6-8b54-1518fdad49b3,['colon'],colon-normal
+85b7d376-624c-47f1-9b58-f51423eb4da3,"['colon', 'polyp']",polyp
+99bb332a-8ba4-45ce-8b2f-e8f3c58302b4,"['colon', 'growth', 'instrument']",
+1792334f-693c-4149-bb51-a4d37adf5733,"['colon', 'polyp']",polyp
+af4d899a-3472-40d0-b56b-d3cb7b6e3894,"['colon', 'polyp']",polyp
+db9b82dc-c342-4288-8c3f-388df1dc9e7c,['colon'],colon-normal
+b124c811-bc50-4088-8c9a-388c4e4028fe,"['colon', 'polyp']",polyp
+d7ddf311-fbce-4a46-b463-f49219c34452,"['colon', 'polyp']",colon-normal
+f4625309-e7ca-4808-9c12-f41f64987513,"['polyp', 'instrument']",
+e646ba09-b328-4a14-bac9-b4622c2ed7ab,"['esophagus', 'z-line']",z-line-normal
+d47f6f10-40b8-4adb-9d34-fff6e162a400,"['esophagus', 'z-line', 'inflammation']",z-line-normal
+d9e1a50c-f5a6-4f35-a838-dadb5ea4f400,"['esophagus', 'gej', 'z-line']",z-line-normal
+35b34609-a2bb-4458-bcbe-0868cb474328,['esophagus'],
+51cfa2b9-584b-47fb-94a9-5d06466185c6,"['esophagus', 'gej', 'diverticulum']",diverticulum
+2e2ba800-08bc-4f5b-a7d3-c5e67b158fcb,"['colon', 'polyp', 'inflammation']",
+0f90752d-5f1c-41e3-bb4a-9ae152d81214,"['colon', 'polyp']",polyp
+960e9c62-19e6-49ef-a033-10d4f7e4c2a8,"['colon', 'polyp']",polyp
+edcfa241-c775-42f0-be30-c72044367629,"['colon', 'polyp']",polyp
+612ac1d9-e5fd-4311-a38d-1dc3958f09da,"['colon', 'polyp']",polyp
+f06f9b44-4cee-43a6-add2-6e5430ba8db5,"['colon', 'inflammation']",inflammation
+ea6c1c85-db6d-4dc8-b3a1-a208211d9ae1,"['colon', 'polyp']",polyp
+cd6f0c74-e6e7-4c96-a13b-6290e86b9049,"['colon', 'polyp', 'instrument']",
+fdfad30e-565e-46b3-9cf5-d2a367af9db8,"['colon', 'polyp']",polyp
+7ab3b804-0acf-43c6-b5ef-66c9af3a73b9,"['colon', 'growth']",growth
+8d487920-6ed7-4a5d-9d5d-dc0786df463f,"['colon', 'polyp', 'inflammation']",
+2fe55c32-4960-4f74-9adf-061bed6ceab3,"['colon', 'polyp']",polyp
+c0215bd3-2bcc-43df-925c-9e3388c70662,"['colon', 'polyp']",polyp
+62b8ebfb-88c7-4fd3-ba90-3b99fb57ca67,"['colon', 'polyp']",polyp
+33b9852b-457b-4e9a-bbfe-ab9b5f644f20,"['fundus', 'instrument']",fundus-retroflexion
+1e84a316-c115-4ff3-a53a-139c1797964e,"['fundus', 'instrument']",fundus-retroflexion
+41d7f5f9-4ef4-4958-954c-fcbe156c8bfb,"['stomach', 'pylorus', 'polyp', 'blood', 'instrument']",
+9f431d5e-48e1-4044-9f2f-714cfe7c2985,"['stomach', 'pylorus', 'blood', 'instrument']",instrument
+47719a8c-7050-44c2-b581-b69ed7de8722,"['stomach', 'pylorus', 'polyp']",polyp
+b1759fd3-e7d6-44c1-ae84-509ba70df5fc,[],
+0efc87ea-035f-4335-9439-8b60d53dfdb3,['inflammation'],inflammation
+d195265a-9731-4e52-9f3b-ced4703bd879,"['stomach', 'polyp']",polyp
+3ab0f92b-b79d-4cdd-887e-1b86dd8afb53,"['fundus', 'polyp', 'instrument']",fundus-retroflexion
+aedd0a94-ffcc-49e2-b61a-c680ee749804,['pylorus'],pylorus-normal
+67a790c4-ba7e-4807-87d1-5f5fb2c4d538,"['fundus', 'instrument']",fundus-retroflexion
+efe6bfbd-b9b9-44b4-926d-87af39d268b2,['esophagus'],
+f5aa5b6a-2496-4ba1-9443-563b55e9d58c,[],
+4feb4ec3-9402-44db-bbd1-8c2eb98858af,[],
+30db6966-e21a-40a1-8b4a-2c7490851224,"['esophagus', 'z-line']",z-line-normal
+1131b361-675b-4d09-959b-58f6cdccce12,"['stomach', 'duodenum']",duodenum
+4c71038e-a355-4e62-a307-56a05c8efdfd,"['stomach', 'polyp', 'blood']",polyp
+54446659-94dc-46c0-aef2-a93d56a0c3f4,"['stomach', 'inflammation']",inflammation
+28ae7b0c-b627-4578-814a-fc5b00f71409,"['esophagus', 'inflammation', 'esophagitis']",esophagitis
+93a5acd1-6432-4079-a5aa-8b24f5b95734,"['esophagus', 'z-line']",z-line-normal
+44bdb4d4-8fa2-4150-978a-e83e5759466a,[],
+0858fc0a-ef71-4990-90cb-4333e914bd8e,['pylorus'],pylorus-normal
+29b1a1c8-d5f8-48d3-a379-3c257c29d8cd,['duodenum'],duodenum
+821114a4-ef17-4a94-b4d1-fe2509e2f496,"['esophagus', 'esophagitis']",esophagitis
+d97bc6fa-3b30-4938-a620-e3dcbebe94fc,"['esophagus', 'z-line']",z-line-normal
+91746003-0828-4655-b0fd-b30bd89b4f30,['esophagus'],
+188c7222-e253-4b2b-843f-c7954fba6b8a,"['fundus', 'instrument']",fundus-retroflexion
+3f7edaaa-2139-40da-968c-f63827c231da,['esophagus'],
+7fbcd972-30da-4367-bfd8-98e4240bf5bd,['stomach'],
+41a6105b-1f04-4413-b75f-b51f0aff0d56,"['esophagus', 'esophagitis']",esophagitis
+b1d649fe-afd6-420c-b9f4-c2e2d05fd076,"['stomach', 'pylorus', 'inflammation']",inflammation
+3b138d0e-c975-4f02-a8d7-53e6ad2edfe2,"['pylorus', 'inflammation']",inflammation
+85d0b28d-efd8-430b-a676-262d0fdeb91d,['instrument'],instrument
+f1ca1c0b-19ae-4f74-a406-e4b2e2e9ff1d,"['esophagus', 'z-line']",z-line-normal
+9882ad84-d755-4cd4-ae58-bf3c546de684,"['pylorus', 'inflammation']",inflammation
+11260584-71c7-46b9-afce-8105f48e80a8,"['duodenum', 'inflammation']",inflammation
+9dd701d5-cc80-4346-aa66-9642d85823da,['polyp'],polyp
+96f9d78e-44d5-4675-8ed2-e2acc55f1d5e,"['esophagus', 'polyp']",polyp
+fbe47f02-0caf-4c00-81e1-1c8ffd58bed3,['stomach'],
+f2d694b3-882f-4026-b2b5-d66d9b6defd9,['duodenum'],duodenum
+f7e43d53-b5b6-411a-8940-77c941f7e3d9,[],
+5a4c2b72-101a-4fe3-bb65-5c599d681089,"['fundus', 'instrument']",fundus-retroflexion
+1f7a3531-6236-404d-8d3a-f3511a114d55,"['stomach', 'ulcer']",ulcer
+50d5aa99-a13d-4db5-9e9e-edcdf0a2702a,[],
+51c526f4-34b5-43a4-bc53-10ec9ddc1726,['pylorus'],pylorus-normal
+ad5ef971-b898-4e65-9eff-4b05555ecea8,['duodenum'],duodenum
+5c744019-e2b1-4dc7-bde0-38d00fa70257,['duodenum'],duodenum
+ae9bb30b-8773-424f-a721-b402a55d0861,['esophagus'],
+4d883224-2cf7-4a9e-b623-293529326a2d,"['fundus', 'instrument']",fundus-retroflexion
+484b1925-4e8a-450a-8a99-ed6e19dd0eff,"['stomach', 'pylorus']",pylorus-normal
+4115f32b-6bd0-4b84-84d3-f4b3c2cc778d,['esophagus'],
+72f55362-a84f-42f5-92ca-8cb6e8019142,"['inflammation', 'instrument']",
+b979f4e2-487c-4c7a-9a31-f38be21009ba,[],
+88e47b1f-4955-4d85-b9b1-c4a74b1248c9,"['esophagus', 'inflammation', 'ulcer', 'blood']",
+9fd3d0ec-780e-4efe-8e1a-601d7473ec1a,[],
+a8ba15d7-51a0-409f-817d-21526db5fcf6,"['polyp', 'instrument']",
+8ec7eb93-962b-44c4-89b9-3c08afc49a4e,['esophagus'],
+b91e44da-9abc-4844-9679-158bdefe166b,"['fundus', 'inflammation', 'instrument']",fundus-retroflexion
+ad0f29e5-30de-40ad-841d-c55100166050,"['esophagus', 'inflammation', 'esophagitis']",esophagitis
+46d98e4a-7faf-4989-ae3c-dbfd1fce7484,"['stomach', 'polyp']",polyp
+e67ca7f9-2ebc-4bb4-8663-23e969a2a578,['stomach'],
+ed1b0f7b-665d-496f-88fc-fa008a8bd27b,['duodenum'],duodenum
+bcd6c05d-bece-4a77-859e-1cf828e02ab2,"['esophagus', 'gej']",
+1b77bdb5-6df9-4626-9a5b-988652946a78,[],
+24905d9c-9812-4f0a-ac7a-fd5c18f61e85,"['stomach', 'pylorus']",pylorus-normal
+9e48b54c-c674-473c-81a0-31b58900abb3,"['colon', 'polyp']",polyp
+cd138612-58b9-4f64-8c4a-1986738cea52,['colon'],colon-normal
+2c2a626d-70e0-4ec0-b312-30771a6057ad,['colon'],colon-normal
+14493c6a-beca-42f4-93df-acd84683de33,['colon'],colon-normal
+4ae9b2b8-4809-4b2d-81fd-95a960291bbf,"['esophagus', 'z-line']",z-line-normal
+00e89a19-b2ed-4465-97bb-972ffc61f70b,"['stomach', 'instrument']",instrument
+019b0cd9-0344-428b-86a8-d6cc85cf8eb9,"['pylorus', 'inflammation']",inflammation
+bc97c81f-cbc5-467e-86b4-1740d2e791e7,['esophagus'],
+cef8634b-ce89-4f9f-a6d9-1104134a3514,['duodenum'],duodenum
+4fa537f7-049e-4011-8239-28eee82bf8c8,"['fundus', 'instrument']",fundus-retroflexion
+b37011ca-d301-416d-bfd5-dc43348839aa,"['duodenum', 'polyp']",polyp
+ce5f79e3-a1fa-4e99-bdcd-2415148c890f,['pylorus'],pylorus-normal
+9a924636-ee43-4803-b904-1f7eedaa2eb9,['instrument'],instrument
+2bb59909-2789-4884-ae72-8487c7a2cddc,"['colon', 'ulcer']",ulcer
+67b2d1db-53e0-4336-b9dc-829d5d770677,"['rectum', 'instrument']",rectum-retroflexion
+bc5aa4b4-09a1-4ba3-92fa-630b199100cb,"['esophagus', 'inflammation']",inflammation
+e1550233-f31c-4c10-8003-fb67bbcc792b,"['stomach', 'ulcer']",ulcer
+2f97f258-8621-4c8c-b7e4-82eb5274153e,[],
+b1ceae16-4c20-4033-b747-05dd9ffc6d34,"['stomach', 'pylorus', 'inflammation']",inflammation
+4bca0454-8b1e-4f1b-80a5-7718fa1d1c0a,"['duodenum', 'inflammation']",inflammation
+d9ee2567-a447-4d74-8dcb-9c1db4848ce6,['instrument'],instrument
+2732df48-de65-4e45-9385-499010a87eaf,"['rectum', 'inflammation', 'instrument']",rectum-retroflexion
+075a818a-5503-4198-8635-903e5752f405,['polyp'],polyp
+40bba5c3-6dd0-4cd6-8726-2de2b91b3a76,['esophagus'],
+6569efc5-5938-4688-acc1-46ebb7913c74,"['esophagus', 'inflammation', 'esophagitis']",esophagitis
+a4b86c96-daf9-4c92-a021-1c4e467a4f25,"['stomach', 'instrument']",instrument
+af8b8c82-7979-4251-bea7-10a52ef2ba25,"['esophagus', 'gej', 'z-line']",z-line-normal
+be47429b-addb-4155-a285-8ce5612319cf,"['esophagus', 'inflammation']",inflammation
+df6c52f5-5f57-4865-a05f-08aca13fe4dc,"['esophagus', 'z-line']",z-line-normal
+ff04a42a-8cc8-4957-a784-1295c83d4e7f,['duodenum'],duodenum
+223fed4f-48c2-47c5-9aff-f79879246416,['instrument'],instrument
+68198325-62c1-446b-a413-97196f759eed,"['pylorus', 'inflammation', 'ulcer', 'blood']",
+368373d6-6d8d-4de5-934f-b46194994815,"['stomach', 'inflammation', 'ulcer']",
+87ebf3c4-aafa-4384-b777-8c62df1d5f7c,['esophagus'],
+0639a16b-1163-4af5-bee2-4b4b23287491,['ulcer'],ulcer
+089c10b6-a272-4c4e-bb23-9b6ea5eedd7a,['duodenum'],duodenum
+6506de64-cb50-4e05-9e70-7d9a3bb74d71,"['stomach', 'instrument']",instrument
+a8f1584f-4cc7-4217-80f4-676d3e8e9583,"['stomach', 'pylorus']",pylorus-normal
+454d054c-a666-4f8b-b474-27b954d5c8cf,['stomach'],
+38f1a37b-ca38-4658-8b98-34af2085e06e,['esophagus'],
+05d40dcc-d8a5-4366-aac7-5bec9056374f,"['stomach', 'polyp', 'instrument']",
+3fa626ca-fa86-4327-86f8-fb635e930663,['esophagus'],
+5605ac3d-8232-4f6e-be1e-045fb20f9888,"['esophagus', 'gej', 'z-line']",z-line-normal
+b9a4c6b9-df1b-484a-a09a-34e2b088497b,"['stomach', 'inflammation']",inflammation
+7a1587c2-689f-47ea-847f-582261ecea1a,['stomach'],
+e00c7199-fc6c-4dcd-9eb4-c5582e6ecdc3,"['polyp', 'instrument']",
+6909d542-0b6e-4326-a9ac-2511e517ec8f,['esophagus'],
+84fd7a93-4638-4088-b0d1-e5191e6f837f,['duodenum'],duodenum
+c12bff78-3d26-42b7-8810-4eeac213500c,"['stomach', 'fundus', 'instrument']",fundus-retroflexion
+badcf4ac-0bb5-4a11-99f5-4d70feb552d1,['colon'],colon-normal
+86102084-c491-400c-af74-6a93849ce49e,"['stomach', 'inflammation']",inflammation
+6474a6bc-d321-4c0a-a384-0ed497bfd225,"['stomach', 'pylorus', 'polyp']",polyp
+33b42afc-e735-4051-9e32-063b2c4dc4e3,"['esophagus', 'gej']",
+1d1449a5-3c2f-4c4a-af30-4d09c6ac947c,"['esophagus', 'gej']",
+0d384870-7d99-4246-904a-a91bba8cb02e,['duodenum'],duodenum
+e570786f-d195-476e-b213-a7c259d86fae,['esophagus'],
+088ae72a-0088-4d60-9889-3767f541969a,['pylorus'],pylorus-normal
+9b07ccea-f13f-4fdd-8fdd-7eb25eb85144,['instrument'],instrument
+0fa79a70-501c-44e5-96fe-0775592b7b44,"['esophagus', 'gej']",
+06b6d90f-009f-4629-a0ce-cd0bb7926c42,['duodenum'],duodenum
+d1fbeb11-ced8-44ee-b9a5-491db5951c04,['esophagus'],
+2193fbbd-bffa-4f36-b9c1-d059191c4d5f,['stomach'],
+7db19ac2-0a10-4a70-9003-47cbb461ea94,"['fundus', 'instrument']",fundus-retroflexion
+1d64ea58-aa5d-4b8b-ae0f-6bf1aebe009f,['duodenum'],duodenum
+9c64dbb5-3bff-462c-9041-0b3dfe852e37,['colon'],colon-normal
+1fa9450b-63a3-48cd-823e-06667550f18d,['duodenum'],duodenum
+8434cfd0-2f45-46b2-94c5-77ead5840e0b,"['esophagus', 'inflammation', 'growth', 'ulcer']",
+3182e309-fc74-4c2f-a69b-eba3ece2a21b,"['stomach', 'inflammation', 'instrument']",
+7bef5ac0-6997-4c89-ad99-8b692ff9afe4,"['stomach', 'pylorus']",pylorus-normal
+aadd82e4-eccc-4e43-96fa-6eb1c3f92695,"['fundus', 'instrument']",fundus-retroflexion
+937b3274-51f3-473d-9304-05c477c7f1ab,"['esophagus', 'gej', 'z-line']",z-line-normal
+6dc032c2-a250-4912-9c6f-b4c1848e8887,"['stomach', 'pylorus']",pylorus-normal
+84131cf8-abf1-4dfa-873d-8f3cd91dcf19,['colon'],colon-normal
+16813262-f225-4e38-bda2-9446a0a6e66e,"['fundus', 'instrument']",fundus-retroflexion
+567fa43a-7c25-4a51-b11c-eec47fc769f1,['esophagus'],
+f6a97200-3e26-4b00-b4aa-10b8a11c2387,"['colon', 'polyp']",polyp
+ee60d009-7022-4996-8f84-a4a20048b845,"['esophagus', 'inflammation']",inflammation
+1d810df2-5e4b-47a3-8070-ff8cd3c89a37,"['stomach', 'instrument']",instrument
+06ce344b-2337-4f77-9488-b6521af45f0c,['pylorus'],pylorus-normal
+d31bb941-a33b-456e-ba58-7f01653157d4,"['esophagus', 'gej']",
+63c57455-12ce-4fb2-9815-521627576433,"['esophagus', 'gej']",
+985cee06-7876-4091-ae1d-fe91de37a76a,"['stomach', 'pylorus']",pylorus-normal
+ce1a33b2-fa5f-42f7-b936-fa3d03a78631,['stomach'],
+475fccea-f826-431d-93ca-d54bee765621,['instrument'],instrument
+6a327f89-c4e9-4872-bd28-cb61ffd9ab07,"['esophagus', 'z-line']",z-line-normal
+d0b4b273-508f-4ab7-88f4-83610b62acf0,"['esophagus', 'gej', 'z-line']",z-line-normal
+ff29ccf4-e534-4041-a40c-10288b36b389,['colon'],colon-normal
+0d3fedf4-a30b-4fb9-bc4a-aabcb565b824,['esophagus'],
+61c2acf8-cd79-485e-8bae-2656fcea14be,['duodenum'],duodenum
+ed9b558f-5ba1-4df2-9f26-75ddf5b4ae76,"['stomach', 'instrument']",instrument
+0a174faa-1838-4032-b7b7-4d699017eb41,"['esophagus', 'gej']",
+3d5cdf3c-b9ad-40af-a97e-d4a4a50d3e21,['pylorus'],pylorus-normal
+188ecbe4-33a8-4cd7-b8c0-a5f7105cc260,"['stomach', 'instrument']",instrument
+0b1f7e0b-439c-4a1a-8059-c9d9e685fc6d,"['stomach', 'fundus', 'instrument']",fundus-retroflexion
+5a9c0a89-2830-48f6-b84d-d4d63ec2f297,"['esophagus', 'gej']",
+61ffaa42-1a59-484a-bee8-3c5bc5b91c62,"['esophagus', 'inflammation']",inflammation
+de02cebb-ebc2-4aa6-958e-7f1ec9fafb63,['instrument'],instrument
+c89ebfbf-27cc-47df-8043-9182f1700646,[],
+5e1dc076-995c-4374-8bb6-cf4f62bc867f,['instrument'],instrument
+93afce56-cb2e-44e5-8f18-61b348124a92,"['esophagus', 'z-line']",z-line-normal
+57dbe037-7871-4654-b35b-58e788889d3f,"['stomach', 'inflammation']",inflammation
+1e9b7118-10cb-48f2-8250-588b07b266a1,"['stomach', 'fundus', 'instrument']",fundus-retroflexion
+7f0403de-a2a7-4277-8124-3fe456c72245,"['esophagus', 'gej', 'z-line']",z-line-normal
+d9451824-682d-4483-930f-cc3d9874f22d,['pylorus'],pylorus-normal
+71b89882-5b27-4012-89ec-dfe61f4791a1,['esophagus'],
+cb2fffd8-c0fb-4fd6-8f14-242da364df37,"['fundus', 'instrument']",fundus-retroflexion
+abba7d12-31d6-47b7-9a6c-8de1e235b7d6,['esophagus'],
+00aecd58-1537-490a-bb4c-ed75916d690b,"['esophagus', 'z-line']",z-line-normal
+a6e27a49-b9a9-4981-bc36-940720dbca8d,[],
+e192e4cb-9cb2-4ccd-a7e3-1e457c716b51,"['polyp', 'instrument']",
+a9cd2634-dca5-451a-b5a7-4c8a1cec9f6e,['esophagus'],
+03184dfc-4450-4f18-abe0-b0c66a0d8cc4,[],
+c53db44b-3015-4b2f-9721-ec19f1707de7,['pylorus'],pylorus-normal
+8a723aba-9296-468d-95ca-e366c4d533aa,['duodenum'],duodenum
+180ee918-6fde-4e68-8f7a-3de9245c4e40,['colon'],colon-normal
+68960d56-03c8-481b-bf99-540698cf3b05,"['stomach', 'pylorus']",pylorus-normal
+43ab43b3-6202-4d96-b5cb-eeeab60e2fbd,"['stomach', 'fundus', 'instrument']",fundus-retroflexion
+470e5332-25e8-4bab-9c0e-5b1976fd5e5c,['colon'],colon-normal
+b5cdb5a1-5cee-4412-b44d-a780df761315,"['fundus', 'instrument']",fundus-retroflexion
+9f60bfc7-3df8-462e-a7ce-f169ad0bdd8a,"['esophagus', 'gej', 'z-line']",z-line-normal
+26f842dd-3824-4a7b-8b9b-c254c02e3932,"['colon', 'polyp']",polyp
+a1b0027c-a5dc-4701-abef-9f091efdf497,"['stomach', 'pylorus']",pylorus-normal
+5a4256fe-02c4-4adb-bb6c-f66fafb0f51a,"['stomach', 'fundus', 'instrument']",fundus-retroflexion
+57ce14d5-6223-46f0-b644-293176a76aa5,"['esophagus', 'z-line']",z-line-normal
+3eb38e69-2ce1-4833-b717-6ddc43a37cd4,['esophagus'],
+7dc64db5-f002-40ba-a3e8-d0ca7cb17d83,['stomach'],
+5b6a9c9f-8900-4f20-9957-885d3555957a,"['esophagus', 'polyp']",polyp
+c93b5c53-2468-4bd6-b060-ba3f85b31952,"['esophagus', 'gej']",
+028632a7-0e1d-4601-a7f1-584d1c6d4150,"['esophagus', 'blood']",
+69ea4a22-d373-453e-80a1-b7047105d12d,"['stomach', 'growth', 'instrument']",instrument
+2658cc64-ba2c-4349-ba55-da9df69d8a59,"['stomach', 'inflammation']",inflammation
+18f2aa3a-3ea6-4763-8e2a-d6cd89e5aeac,"['gej', 'z-line']",z-line-normal
+a07a0ddf-94c8-45c2-b507-72a2923a7440,"['esophagus', 'foreign-body']",foreign-body
+ecfdb52e-f8de-420e-ba08-629226cb4fae,['duodenum'],duodenum
+d12264d1-bc39-4782-b8e8-6d1f6d3e4fe5,"['stomach', 'pylorus']",pylorus-normal
+aff10432-4e6d-4539-a919-8b572c784407,['stomach'],
+a12e458a-2e8c-4b6c-b14b-90e61bbe248f,"['fundus', 'blood', 'instrument']",fundus-retroflexion
+6c710535-a29b-421e-93d6-f81264affbaf,"['esophagus', 'polyp']",polyp
+e442fbe5-0d38-4a9e-80f6-a4c58311f558,"['gej', 'z-line']",z-line-normal
+c10374bb-3c94-4834-9460-dc1388180af4,['pylorus'],pylorus-normal
+0da59996-815f-4562-a351-2c63b65550d1,['esophagus'],
+b3e36029-4536-446f-abca-e6e59bc36c25,"['fundus', 'polyp', 'instrument']",fundus-retroflexion
+53d04a79-059a-4f21-87ef-63986eb2fa35,"['stomach', 'pylorus']",pylorus-normal
+099feb88-dc32-458f-8a1f-9d78872f8c3c,"['gej', 'z-line']",z-line-normal
+82da8374-cdde-48d3-bbce-a2bbea6abbdb,['duodenum'],duodenum
+070875ea-fb47-41b0-b29c-a2b9074eb015,['pylorus'],
+f5ab9500-2cc7-41a7-974c-a4e1d1bd7095,"['stomach', 'polyp', 'inflammation']",
+fb95e3bd-8ca8-4c37-87e3-9e62a450a9a2,"['fundus', 'instrument']",fundus-retroflexion
+60159041-c4ce-4fc2-9cd0-2e94cdaaa90c,['duodenum'],duodenum
+fa4dd025-d287-4b1f-935a-5937c42d9dbb,"['esophagus', 'gej']",
+252bb4c5-6d2a-4904-90bb-4d20fd1c4f7b,"['esophagus', 'gej']",
+048841f5-1951-4b8b-b821-0d153d4941ca,['duodenum'],duodenum
+4a231551-5696-44c0-9a58-705e9dec9dc2,"['esophagus', 'z-line']",z-line-normal
+6be85bb4-5a86-4ed4-bd42-64215356bb97,['stomach'],
+af240f6c-df2d-4411-914a-df0f14ec026e,['stomach'],
+01f0af71-6aa3-47df-b9b9-d46ac4ca6831,['esophagus'],
+37ffee69-5ba6-4b7d-8537-b971ab7fa9a5,"['stomach', 'pylorus', 'polyp']",polyp
+3caacbb0-dd39-416f-87c3-5fa214f442ab,"['polyp', 'instrument']",
+869bbfc3-4b49-4990-8d3b-9a4f73b7b6fe,"['polyp', 'instrument']",
+c5471a9f-4723-4eb3-b6a6-6f8034f86310,"['pylorus', 'inflammation']",inflammation
+a28165fb-ab4a-40a9-877d-bb1314392927,"['growth', 'instrument']",
+e4d8aec7-e00f-44b2-a06b-de852f533688,"['esophagus', 'esophagitis']",esophagitis
+c2cf3615-44b3-47ac-86e6-d3b72c437a11,"['esophagus', 'esophagitis']",esophagitis
+a5d6568e-7511-4da4-acd9-d2bc1584d96b,"['esophagus', 'gej', 'z-line']",z-line-normal
+044d1be0-07b0-4947-b050-3930f7a1a0a0,[],
+8ca17d90-cdce-44b8-b274-921e40b13007,['duodenum'],duodenum
+e323366f-a4ca-4058-93c9-593625d21fee,['esophagus'],
+121de27c-840f-489f-af70-061167918c8b,"['foreign-body', 'instrument']",foreign-body
+d075ba96-a85d-4836-a682-b1945948ac36,['esophagus'],
+94d12054-761d-4d26-8596-3e956e2f44ee,['esophagus'],
+7284b559-9dda-4be0-be74-72b7a9fcc5de,"['stomach', 'fundus', 'instrument']",fundus-retroflexion
+6a3420de-ebc0-45a4-aa28-05e8fa6eba17,['duodenum'],duodenum
+0080ade4-4158-4344-918d-e58081bbfcc3,"['stomach', 'pylorus']",pylorus-normal
+9a9ce196-053b-4b65-a9fc-3c356067aa71,"['colon', 'inflammation']",inflammation
+0be2e824-21fc-466d-8d8d-1d8f29d29d58,"['stomach', 'pylorus', 'inflammation']",inflammation
+3dd5f1fd-562f-46d2-9aab-5a42db950045,['duodenum'],duodenum
+395f64fd-c222-4e66-a47f-50f8f142ccc3,"['esophagus', 'gej']",
+1bcce612-da13-46aa-9db2-f78bcb29efc3,"['polyp', 'inflammation']",
+081e032c-a6a3-4272-ac31-bf64fe4a69f4,"['stomach', 'polyp', 'inflammation', 'blood']",
+4a999139-8dd0-487f-9384-841d8824a7d3,"['stomach', 'pylorus']",pylorus-normal
+7f057075-a878-4f25-9475-ce2cb4957edf,"['stomach', 'pylorus']",pylorus-normal
+673747e7-2331-4082-8a34-09a255e9821e,"['stomach', 'pylorus', 'polyp']",polyp
+73a4afcf-af27-4f97-87c6-73b97d5ff2db,"['stomach', 'pylorus', 'polyp']",polyp
+19e984a6-853a-4609-ac02-b625417bc88a,['stomach'],
+f9afc564-ebf6-4ed2-82f6-4a0d10ee3c65,"['esophagus', 'gej', 'z-line']",z-line-normal
+f312a43f-cf6b-45d9-869a-ac006ba3c5ea,"['fundus', 'instrument']",fundus-retroflexion
+95c7e850-c92f-489b-80c6-8f5756d36d48,"['stomach', 'pylorus', 'polyp']",polyp
+db6f440b-6a8b-4ba6-9431-fff3487be406,"['esophagus', 'gej', 'z-line']",z-line-normal
+c806d7a9-f3fc-4167-83c7-320f992ce746,"['stomach', 'pylorus', 'polyp']",polyp
+a247feb3-56a6-4aa9-a1ee-27de6a8aeb81,"['esophagus', 'gej', 'z-line']",z-line-normal
+bbcf6c23-35c9-46db-bd3e-75fc5a3b92a3,"['stomach', 'polyp']",polyp
+87a72093-d09b-400e-9035-20a2b729aa16,"['stomach', 'polyp', 'instrument']",
+8e05469c-270d-42bb-94ea-b926326ed419,[],
+cd23640a-5cab-428b-9d14-0f0aeb89229f,"['pylorus', 'inflammation']",inflammation
+046af1f2-9097-48c0-a5c5-815a4ed7b60e,"['fundus', 'blood', 'instrument']",fundus-retroflexion
+020b53e1-71e0-46dc-84f9-75a8bdf5b292,"['esophagus', 'instrument']",instrument
+283ace74-ebe6-4ff6-81b3-ac175f3441fa,['duodenum'],duodenum
+4f810fc6-69d5-4abc-835a-923ba08c706e,"['polyp', 'instrument']",
+73f1de56-30c0-4e77-a53d-33a95eb4cf58,['inflammation'],inflammation
+ad2b66e7-4b17-4aa0-a57e-ce3bfa4b8a54,"['esophagus', 'foreign-body', 'instrument']",foreign-body
+1e199e3a-5134-4daf-8968-569fccce19b9,"['esophagus', 'inflammation', 'esophagitis']",esophagitis
+8a024048-4b43-4538-9e75-e740d3bcc901,"['stomach', 'pylorus']",pylorus-normal
+85ff76d3-a9ad-4660-9651-3e9aefef1f08,['colon'],colon-normal
+496eb2ec-b743-4051-8a22-a0aa1cc7b1ee,"['esophagus', 'growth']",growth
+87d074f3-3082-4c01-965f-08045b2ad50f,"['growth', 'instrument']",
+dca3b797-e052-4d96-9ac4-bc43762ecc05,['esophagus'],
+7c8c5222-ecb9-45a6-a9f4-9bddb7709235,"['stomach', 'pylorus', 'inflammation', 'blood']",inflammation
+86e03019-4bb0-4df7-a337-7dc287475b01,['stomach'],
+c6302485-2009-4953-b34b-2e1eedd7f52c,['esophagus'],
+c4c39c55-f74c-4465-b51e-cac036e323dc,['duodenum'],duodenum
+3d89e881-b5d9-4261-b84b-c9c532cd889b,['colon'],colon-normal
+deff34d1-c3be-4791-aaee-0e03d7cdecf3,"['esophagus', 'growth', 'blood']",growth
+0c0cd9a6-99fd-4146-b64b-4e7f724c7003,"['colon', 'inflammation']",inflammation
+1e091066-dca2-4716-8a61-2a7e1e981b43,['inflammation'],inflammation
+67d0a92f-7329-4a3d-b1e0-394f5d440324,"['esophagus', 'gej', 'z-line']",z-line-normal
+6bed7ef7-4940-40ff-815d-962c710c01d4,"['esophagus', 'z-line']",z-line-normal
+02084f61-1443-4e58-a1ee-732ee1be90db,"['inflammation', 'instrument']",
+112fa32e-5c12-4bd1-ac49-19a7c81ace17,"['stomach', 'pylorus']",pylorus-normal
+ad37e6e5-f704-4b02-8bda-352b945d66ac,['esophagus'],
+89d633e4-58dd-4ecb-80ec-cb10bb85bcc4,['colon'],colon-normal
+deb18c8e-9ebd-4a3b-98a2-da50027de402,"['stomach', 'instrument']",instrument
+266e9d45-3b76-4cc2-9569-a98f7f35842a,"['stomach', 'pylorus']",pylorus-normal
+64ec31dd-e0af-43f0-a2ba-3131028e973a,"['polyp', 'instrument']",
+136f182f-acd1-4a2e-88e6-f5ad5c453925,['polyp'],polyp
+4505467a-a514-4b15-bdb4-0ecb21c2fb41,['colon'],colon-normal
+56852a62-b67b-4c5d-b607-2efaeddbf32c,"['esophagus', 'z-line']",z-line-normal
+c7fdf274-5962-47c2-bbe6-48ec270fc775,"['esophagus', 'foreign-body']",foreign-body
+6f897abd-5f69-45e0-b1b8-694a96cf3dc7,"['esophagus', 'gej', 'inflammation', 'esophagitis']",esophagitis
+a12daa1e-89ea-4065-a22f-a96ef42e1150,"['esophagitis', 'instrument']",esophagitis
+0a9df4fe-fdf0-4346-8ec3-7a2be07089df,"['esophagus', 'z-line']",z-line-normal
+74c77981-c83f-479c-9ab9-d78d1fead49d,"['stomach', 'pylorus']",pylorus-normal
+43a1ff50-a66d-4d6e-bcfd-259d29eea8b2,"['colon', 'blood']",
+0298a50a-3714-4101-9948-7e86bc3ffd80,"['stomach', 'pylorus']",pylorus-normal
+99433bfd-3148-47dd-a8fb-cbdac873bb46,['stomach'],
+a6a0f1db-5ef8-401f-be12-d1d2225c508d,"['fundus', 'instrument']",fundus-retroflexion
+99ac31d6-fc65-416a-b67c-2c62bb77cfc5,"['stomach', 'pylorus']",pylorus-normal
+892a1b39-5607-4b4d-be60-aa456c0c2cc9,['colon'],colon-normal
+2e721218-d85f-48de-b7b2-b3e370230307,"['colon', 'diverticulum']",diverticulum
+ba939cda-053a-437a-bce5-1264599278f5,['colon'],colon-normal
+d2493615-ecf1-4e08-ac3f-3ac6dba312d6,"['rectum', 'instrument']",rectum-retroflexion
+8be87186-21dd-4932-8161-0e115a89ddab,['colon'],colon-normal
+f4060cb2-a650-42a8-b7b5-9e82a9b92fad,['colon'],colon-normal
+6e05eb18-8215-4f6e-86b7-6d3806f3e371,"['rectum', 'inflammation', 'instrument']",rectum-retroflexion
+b9e1e5c4-c04c-41a1-aa8a-c589ce75fc89,"['colon', 'instrument']",colon-normal
+b174d253-c21d-469d-88f2-8e411627897d,"['colon', 'diverticulum']",diverticulum
+244db9ac-3b0d-4919-b80e-59c9dff14ea1,"['colon', 'diverticulum']",diverticulum
+6469a0a5-3c13-4917-86e1-5d8c9e479aea,['rectum'],rectum-retroflexion
+2c388d0d-4996-4603-bd0e-d340c018ef1b,"['colon', 'diverticulum']",diverticulum
+ae164999-7ce6-4d45-b220-0b3a852cb9b3,[],
+a05ed033-4dce-43fa-947a-b0662875f207,"['colon', 'diverticulum']",colon-normal
+69035497-172f-4539-89ce-da50eac24bf6,"['rectum', 'instrument']",rectum-retroflexion
+43a85b88-d945-4a90-8480-940f1c009ec9,['colon'],colon-normal
+5258e3ba-ed8d-4be4-bc6c-20b5007d100e,"['colon', 'diverticulum']",diverticulum
+f8370e39-a116-471c-827f-30738fed0c6c,"['colon', 'diverticulum']",diverticulum
+37e85c77-7574-4e71-88d8-4e13bde2748f,"['colon', 'diverticulum']",diverticulum
+8a631de5-813d-46ee-820c-e29bedcbec89,"['rectum', 'inflammation', 'instrument']",rectum-retroflexion
+1d5d6596-d966-4584-9faf-f162721df554,['colon'],colon-normal
+d1072093-6f39-4566-b094-e5eaec576f32,['colon'],colon-normal
+2580d5ce-ff7b-4e50-a8ab-dfb7d71122f9,['colon'],colon-normal
+0f961aa4-e84b-4d55-8265-a1fbf2d8e9ea,"['colon', 'growth']",colon-normal
+2a59c026-e549-483a-8229-9244ec2abccc,"['colon', 'diverticulum']",diverticulum
+d56dcf6c-c23a-4b97-96b9-6cdd2316061a,"['rectum', 'instrument']",rectum-retroflexion
+c2491e68-e2b6-45c0-9d4e-0d30be16724e,['colon'],colon-normal
+ff601ca8-c342-4a14-b064-e503d0582dfa,[],
+ba43d83e-b0ab-45a6-9b03-4b942b686dad,"['colon', 'diverticulum']",diverticulum
+22bd6ea3-9c71-45bb-8c0d-a0b9ca92439f,['colon'],colon-normal
+252c2e07-2981-4981-8910-eec50cb542a9,"['rectum', 'instrument']",rectum-retroflexion
+11cd8010-97b8-43ee-9aa1-ca3c6c3a735a,"['colon', 'rectum']",rectum-retroflexion
+733d61a5-12c9-4eb0-bf5b-7c42305d3cf7,['rectum'],rectum-retroflexion
+e46fb5d0-a919-4439-a62e-7a803a74c9ab,"['colon', 'polyp', 'inflammation']",
+1ced28ec-2c9c-4b3c-80f6-b9c6a4a66378,['rectum'],rectum-retroflexion
+925917df-12fb-4b05-9c7c-cf0a2165d271,['colon'],colon-normal
+2a8ed418-2c41-4fdd-bb5d-228e9d8b668a,[],
+d9a7d99d-3f77-4d43-9cc0-d68da8a5791f,['colon'],colon-normal
+847f2af8-2171-4162-8e12-18378d8d6609,[],
+6551049e-9a68-4fb2-ad80-af568e7b38ab,"['rectum', 'instrument']",rectum-retroflexion
+460b9748-b2fe-43e5-bd99-0b779bfaad36,['colon'],colon-normal
+cdf43613-947d-4256-9da7-e00ba91e2374,['colon'],colon-normal
+70e0ce1e-7b56-41cd-9734-726d95876e70,"['rectum', 'inflammation', 'instrument']",rectum-retroflexion
+1d928e5d-4a30-40de-90d9-630612c4dd5a,"['colon', 'polyp']",polyp
+32c57f86-b6ae-4e88-bdcc-6de1fb1d515d,"['rectum', 'instrument']",rectum-retroflexion
+131ba578-2b35-400d-adbf-8233442a18ec,"['colon', 'polyp']",polyp
+09862e53-b657-4493-914f-79f492dca408,"['colon', 'polyp']",polyp
+408a6e4b-8b81-404a-a537-34a0db45eb3e,['colon'],colon-normal
+9fea2143-d3da-4124-bf44-19f9efbeff77,['colon'],colon-normal
+6d9a791b-6707-4319-aeb1-19b53ed73cc9,"['colon', 'diverticulum']",diverticulum
+0a095789-29ca-457a-b5f3-14f33eff7835,['colon'],colon-normal
+9c57659a-da76-4187-b260-f742831f6030,['colon'],colon-normal
+3f160ed3-2512-4136-9644-809a6a3e3603,['colon'],colon-normal
+bc41a1fa-5396-4f1f-a986-7e7a1a48cbe1,['colon'],colon-normal
+9c918580-7c04-4a8d-84b1-c58d05e1498f,"['rectum', 'instrument']",rectum-retroflexion
+b8e92f54-6ed7-46dc-9363-4b6c3f6655ba,['colon'],colon-normal
+020270b4-dd1a-42da-816c-bdffbe545636,['colon'],colon-normal
+b43ffcc8-0ca2-4779-b92f-9951a9c22515,"['colon', 'inflammation']",inflammation
+aea515f3-ce3d-4a65-a613-4c3f46facce9,"['rectum', 'inflammation', 'instrument']",rectum-retroflexion
+c829841c-2e1c-46d2-a786-835e0ec30d75,['colon'],colon-normal
+9564a5c9-cfbb-49d6-af91-ee20ce142a7e,['colon'],colon-normal
+2ba276d3-40aa-466e-a42b-55111b836590,[],
+986e20b8-8026-437c-b44f-f0ae9ddf6fdc,['colon'],colon-normal
+e92d9151-ed18-460b-849f-65fdd1b42659,"['colon', 'inflammation', 'ulcer']",
+3362292a-1de6-406f-a1f5-87c179730a17,"['colon', 'ulcer']",ulcer
+38f0947d-eb9c-4e07-bcf7-42a0208f55c9,"['colon', 'ulcer']",ulcer
+7465247b-a2d7-48ab-b7b1-42b065928ed5,"['rectum', 'instrument']",rectum-retroflexion
+5a33405d-e934-47f2-b36e-e48ce99ff49b,['colon'],colon-normal
+7f0fe423-4c89-4cc9-af3a-d15a7a706af9,[],
+f16c1a92-71ef-4d64-bcec-cd97fff6b22f,"['rectum', 'instrument']",rectum-retroflexion
+0fc919f9-740c-4172-a799-280143768057,['colon'],colon-normal
+51c39653-de94-4c78-ad79-3f6133090f62,['colon'],colon-normal
+85b7cf59-f303-4888-b070-9921a09c8368,"['stomach', 'fundus', 'instrument']",fundus-retroflexion
+baaeee76-7695-47ab-9601-57b85baaa261,"['colon', 'diverticulum']",diverticulum
+e1603e57-1b07-4a45-b138-d7e9a32ed694,['colon'],colon-normal
+128f33e5-cbcb-4898-9f83-0d4e5dd68d58,['colon'],colon-normal
+415b83de-24c8-4c11-9ed2-48df73dc6be1,[],
+17a1faeb-498c-431c-8731-0d2b43a33909,[],
+634f6311-0920-4c67-ac83-544df10dae98,"['colon', 'diverticulum']",diverticulum
+a4b281b4-cbce-4993-a588-7b2d55226f86,"['colon', 'diverticulum']",diverticulum
+8526c1f5-70f4-4010-a167-639bad90366b,"['colon', 'diverticulum']",diverticulum
+2e137b26-c8df-420b-89ca-79fdb07a0528,['instrument'],instrument
+6186dec4-0adc-4e54-b843-16f9608daeca,['instrument'],instrument
+1d50fff4-f843-4033-b299-36791293284e,"['colon', 'inflammation']",inflammation
+9bcf1798-f5be-42a8-a7c7-3992655f3499,"['colon', 'inflammation']",inflammation
+c8b5de34-4fff-4d23-ae72-1866b6671a00,['colon'],colon-normal
+168c5da5-f5c6-4e64-a378-91f7418a4b7d,['colon'],colon-normal
+a24f663d-ae27-4a89-8f3f-544530f34e76,"['rectum', 'instrument']",rectum-retroflexion
+214f4225-f54a-423d-848a-8d8982e932ed,"['polyp', 'inflammation', 'blood']",
+1e6ac1b6-23d4-4031-9f1d-65f0e3ac797e,['colon'],colon-normal
+111f6c30-3c8d-499a-9e57-ecd809beca06,['colon'],colon-normal
+093f4f9f-dcf5-4a13-bfa0-01f4f5c5aa62,['colon'],colon-normal
+2ee35125-cbb9-45ec-816d-f9d6e1827751,['colon'],colon-normal
+f45bcd56-4669-45ce-8b04-bc1ad1f77c90,['colon'],colon-normal
+c01a7328-dc0d-46a8-bfbc-68f4520eb11f,['colon'],colon-normal
+b238284c-1c9c-4aee-8ede-44a06b908558,[],
+aaed8049-7b69-4b93-a6a5-c4bd80d8cfbd,"['rectum', 'instrument']",rectum-retroflexion
+8d1b8f6e-2eb6-4115-97a3-ababbeb60d3b,['colon'],colon-normal
+8aaab344-13cf-4a9e-a741-84e58be6d1bc,['colon'],colon-normal
+a9bf6bd7-3e6a-45f8-ade7-75f889ae04b4,['colon'],colon-normal
+64259e29-b12c-443c-a201-8ed3231b9d1e,['colon'],colon-normal
+20ceb3ca-f599-4e1f-a57f-d35347ed8729,"['colon', 'polyp']",polyp
+8e700ab0-514e-40da-9a43-8a8a1d99e1de,"['colon', 'growth']",growth
+49d6b994-f8a1-4a3b-8c71-99b08077c9b7,"['colon', 'polyp', 'blood']",polyp
+0bd6fd80-223b-4dc6-84c4-d2ac2798fb63,"['polyp', 'instrument']",
+153cb6f8-575f-4ea2-8d78-b1afc985822e,['colon'],colon-normal
+4ef972ec-83db-47f9-962f-1b4ade6a2c85,[],
+d653622b-67e6-45f0-9ac3-80cd5131fabe,"['rectum', 'inflammation', 'instrument']",rectum-retroflexion
+fada315c-ced8-4788-8b80-2ace5211d581,"['colon', 'diverticulum']",diverticulum
+d3bdafa7-4742-4544-ba13-64f213f616ce,[],
+5323b8d0-b2a4-4d1a-a648-7c89c72cb547,"['colon', 'diverticulum']",diverticulum
+ef59696f-1c29-4633-81ac-b2632af700ad,"['rectum', 'instrument']",rectum-retroflexion
+9596c304-1925-44f6-97ea-0441cd4d69ee,"['colon', 'diverticulum']",diverticulum
+0177ff2c-fa80-4126-89fe-7c98776621b7,['colon'],colon-normal
+6108bbc2-b880-48f1-a27b-9e82d5a2b1b0,"['colon', 'diverticulum']",diverticulum
+f8f79f6d-8959-4955-b0e1-e576ef729b1b,"['inflammation', 'ulcer', 'blood']",
+599f31a0-f460-4bbe-88c8-c75fdd3fc9a5,"['rectum', 'instrument']",rectum-retroflexion
+429d9652-d43b-4f05-8fc9-db70ada99287,['colon'],colon-normal
+3f0c9dc7-7511-46d0-99fd-ecee67bc583f,['colon'],colon-normal
+b2f16879-3789-4b14-9682-28afa064f878,"['rectum', 'instrument']",rectum-retroflexion
+66bb9d01-9952-4652-ae6d-25d332ba6101,"['rectum', 'instrument']",rectum-retroflexion
